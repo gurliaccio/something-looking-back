@@ -1,0 +1,1070 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Something Looking Back</title>
+<meta name="claude:search" content="An illustrated natural-history book about eyes and light-sensing across all living things, from bacteria, algae, plants and fungi to animals, the deep ocean and humans. Read it as a long scrolling book with chapter links and line-drawn plates, listen to each chapter read aloud, or print it to a 6 by 9 inch PDF. Popular-science book, natural history of vision, evolution of the eye.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Instrument+Sans:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1519);--ink:light-dark(#14191b,#e4ecef);--mute:light-dark(#56656b,#93a7ae);--sea:light-dark(#0b4f6c,#7cc6df);--deep:#062a3a;--acc:#ff5a36;--plate:light-dark(#eaf3f6,#10262f);--rule:light-dark(#cfdde2,#24414c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.62 Literata,Georgia,serif;overflow-x:clip;font-optical-sizing:auto}
+h1,h2,h3{font-family:Gloock,Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+p{margin:0 0 .9em;hyphens:auto}
+.wrap{max-width:680px;margin:0 auto;padding:0 20px}
+.lbl,figcaption,nav{font-family:"Instrument Sans",system-ui,sans-serif}
+html{scroll-padding-top:72px}
+svg .l{fill:none;stroke:var(--ink);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}svg .t{fill:none;stroke:var(--ink);stroke-width:.8}svg .s{fill:var(--sea)}svg .so{fill:none;stroke:var(--sea);stroke-width:1.6}svg .a{fill:var(--acc)}svg .ao{fill:none;stroke:var(--acc);stroke-width:1.8}svg .i{fill:var(--ink)}svg .b{fill:var(--bg)}svg .p{fill:var(--plate)}svg text{font:500 12.5px "Instrument Sans",system-ui,sans-serif;fill:var(--ink)}svg text.m{fill:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@page{size:6in 9in;margin:.72in .66in .8in;@bottom-center{content:counter(page);font:9pt "Instrument Sans",sans-serif;color:#56656b}}
+@page bleed{margin:0;@bottom-center{content:none}}
+@media print{body{font-size:10.6pt;line-height:1.5;-webkit-print-color-adjust:exact;print-color-adjust:exact;background:#fff;color:#14191b}.wrap{max-width:none;padding:0}nav.toc-bar{display:none!important}figure{margin:12pt 0!important}}
+</style>
+</head>
+<body>
+<style>.listen{display:flex;align-items:center;gap:12px;margin:0 0 22px;font:600 13px "Instrument Sans",sans-serif;color:var(--sea)}.listen audio{flex:1;min-width:0;height:40px}@media print{.listen{display:none}}</style>
+<style>
+.dyk{float:right;clear:right;width:min(46%,290px);margin:6px 0 18px 26px;padding:16px 18px 16px;background:var(--plate);border-radius:18px 18px 18px 4px;position:relative;font:15px/1.5 "Instrument Sans",system-ui,sans-serif;box-shadow:0 6px 22px rgba(6,42,58,.14);animation:dykfloat 7s ease-in-out infinite}
+.dyk::after{content:"";position:absolute;left:-9px;bottom:10px;border:10px solid transparent;border-right-color:var(--plate);border-left:0}
+.dyk .q{display:flex;align-items:center;gap:8px;font-weight:600;font-size:13px;color:var(--acc);margin-bottom:6px}.dyk .q svg{width:22px;height:14px;flex:none}
+.dyk p{margin:0 0 .6em;hyphens:none}.dyk p:last-child{margin:0}.dyk figure{margin:8px 0 6px;padding:0;background:none}.dyk figure svg{width:100%;height:auto}
+@keyframes dykfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@media(min-width:1320px){.dyk{width:270px;margin-right:-310px}}
+@media(max-width:560px){.dyk{float:none;width:auto;margin:20px 0}}
+@media print{.dyk{animation:none;box-shadow:none;border:1px solid #cfdde2;width:44%;font-size:8.6pt;padding:8pt 9pt;margin:2pt 0 8pt 12pt;break-inside:avoid}.dyk::after{display:none}}
+</style>
+<style>
+.cover{background:var(--deep);color:#e9f4f7;min-height:100vh;display:grid;grid-template-rows:auto 1fr auto;padding:28px 20px 36px;position:relative;overflow:hidden}
+.cover .top{max-width:1000px;width:100%;margin:0 auto;font:600 14px "Instrument Sans",sans-serif;color:#7cc6df}
+.cover svg{width:min(78vmin,560px);height:auto;margin:auto;display:block}
+.cover h1{font-size:clamp(44px,8vw,82px);text-align:center;color:#fff}
+.cover .sub{text-align:center;max-width:540px;margin:14px auto 0;color:#bcd9e2;font-style:italic;font-size:19px}
+@keyframes drift{to{transform:rotate(360deg)}}.cover .iris{transform-origin:200px 200px;animation:drift 240s linear infinite}
+.cover svg .look,.cover svg .pupil,.cover svg .lid{transform-box:view-box}.cover .look{animation:look 16s ease-in-out infinite}@keyframes look{0%,14%{transform:translate(0,0)}20%,34%{transform:translate(-16px,-5px)}40%,52%{transform:translate(14px,4px)}58%,70%{transform:translate(4px,-9px)}76%,100%{transform:translate(0,0)}}.cover .pupil{transform-origin:200px 200px;animation:dilate 11s ease-in-out infinite}@keyframes dilate{0%,100%{transform:scale(1)}40%{transform:scale(1.28)}70%{transform:scale(.82)}}.cover .lid{transform:translateY(-222px);animation:blink 9s infinite}@keyframes blink{0%,62%{transform:translateY(-222px);animation-timing-function:cubic-bezier(.5,0,.9,.6)}63.2%{transform:translateY(0);animation-timing-function:linear}63.7%{transform:translateY(0);animation-timing-function:cubic-bezier(.2,.6,.4,1)}66%{transform:translateY(-222px)}92%{transform:translateY(-222px);animation-timing-function:cubic-bezier(.5,0,.9,.6)}93.2%{transform:translateY(-10px);animation-timing-function:cubic-bezier(.2,.6,.4,1)}95.4%{transform:translateY(-222px)}95.9%{transform:translateY(-222px);animation-timing-function:cubic-bezier(.5,0,.9,.6)}97.1%{transform:translateY(0);animation-timing-function:cubic-bezier(.2,.6,.4,1)}100%{transform:translateY(-222px)}}@media print{.cover .lid{display:none}}.cover .ey{opacity:0;transition:opacity 1.2s ease-in-out}.cover .ey.on{opacity:1}.cover .eyl{font:italic 400 17px Literata,Georgia,serif;fill:#e9f4f7;text-anchor:middle}.cover .eyc{font:600 11.5px "Instrument Sans",sans-serif;fill:#7cc6df;text-anchor:middle}@media print{.cover .ey{opacity:0!important;transition:none}.cover .ey:first-of-type{opacity:1!important}.cover .eyl,.cover .eyc{display:none}}
+@media print{.cover{page:bleed;height:9in;min-height:0;break-after:page;padding:.6in .5in}.cover svg{width:3.9in}.cover h1{font-size:40pt}.cover .sub{font-size:12pt}}
+</style>
+<header class="cover">
+<div class="top">An illustrated natural history of the eye</div>
+<svg viewBox="0 0 400 400" role="img" aria-label="Photographs of eyes that fade into one another: Homo sapiens, Octopus vulgaris, Felis catus, Capra hircus, Sepiida, Phidippus regius, Odontodactylus scyllarus, Uroplatus fimbriatus, Pecten maximus, Bubo bubo, Hexanchus nakamurai, Crocodylus siamensis, Bison bonasus">
+<defs><clipPath id="eyc"><circle cx="200" cy="190" r="160"/></clipPath></defs>
+<circle cx="200" cy="190" r="168" fill="none" stroke="#7cc6df" stroke-width="1.2" opacity=".6"/>
+<g class="ey on"><image href="cover/homo.jpg" x="40" y="30" width="320" height="320" clip-path="url(#eyc)" preserveAspectRatio="xMidYMid slice"/><text x="200" y="378" class="eyl"><tspan class="lat">Homo sapiens</tspan></text><text x="200" y="396" class="eyc">Human</text></g>
+<g class="ey"><image href="cover/octopus.jpg" x="40" y="30" width="320" height="320" clip-path="url(#eyc)" preserveAspectRatio="xMidYMid slice"/><text x="200" y="378" class="eyl"><tspan class="lat">Octopus vulgaris</tspan></text><text x="200" y="396" class="eyc">Common octopus</text></g>
+<g class="ey"><image href="cover/felis.jpg" x="40" y="30" width="320" height="320" clip-path="url(#eyc)" preserveAspectRatio="xMidYMid slice"/><text x="200" y="378" class="eyl"><tspan class="lat">Felis catus</tspan></text><text x="200" y="396" class="eyc">Cat</text></g>
+<g class="ey"><image href="cover/capra.jpg" x="40" y="30" width="320" height="320" clip-path="url(#eyc)" preserveAspectRatio="xMidYMid slice"/><text x="200" y="378" class="eyl"><tspan class="lat">Capra hircus</tspan></text><text x="200" y="396" class="eyc">Goat</text></g>
+<g class="ey"><image href="cover/sepia.jpg" x="40" y="30" width="320" height="320" clip-path="url(#eyc)" preserveAspectRatio="xMidYMid slice"/><text x="200" y="378" class="eyl"><tspan class="lat">Sepiida</tspan></text><text x="200" y="396" class="eyc">Cuttlefish, species unidentified</text></g>
+<g class="ey"><image href="cover/phidippus.jpg" x="40" y="30" width="320" height="320" clip-path="url(#eyc)" preserveAspectRatio="xMidYMid slice"/><text x="200" y="378" class="eyl"><tspan class="lat">Phidippus regius</tspan></text><text x="200" y="396" class="eyc">Regal jumping spider</text></g>
+<g class="ey"><image href="cover/odonto.jpg" x="40" y="30" width="320" height="320" clip-path="url(#eyc)" preserveAspectRatio="xMidYMid slice"/><text x="200" y="378" class="eyl"><tspan class="lat">Odontodactylus scyllarus</tspan></text><text x="200" y="396" class="eyc">Peacock mantis shrimp</text></g>
+<g class="ey"><image href="cover/uroplatus.jpg" x="40" y="30" width="320" height="320" clip-path="url(#eyc)" preserveAspectRatio="xMidYMid slice"/><text x="200" y="378" class="eyl"><tspan class="lat">Uroplatus fimbriatus</tspan></text><text x="200" y="396" class="eyc">Common flat-tail gecko</text></g>
+<g class="ey"><image href="cover/pecten.jpg" x="40" y="30" width="320" height="320" clip-path="url(#eyc)" preserveAspectRatio="xMidYMid slice"/><text x="200" y="378" class="eyl"><tspan class="lat">Pecten maximus</tspan></text><text x="200" y="396" class="eyc">Great scallop</text></g>
+<g class="ey"><image href="cover/bubo.jpg" x="40" y="30" width="320" height="320" clip-path="url(#eyc)" preserveAspectRatio="xMidYMid slice"/><text x="200" y="378" class="eyl"><tspan class="lat">Bubo bubo</tspan></text><text x="200" y="396" class="eyc">Eurasian eagle-owl</text></g>
+<g class="ey"><image href="cover/hexanchus.jpg" x="40" y="30" width="320" height="320" clip-path="url(#eyc)" preserveAspectRatio="xMidYMid slice"/><text x="200" y="378" class="eyl"><tspan class="lat">Hexanchus nakamurai</tspan></text><text x="200" y="396" class="eyc">Bigeyed sixgill shark</text></g>
+<g class="ey"><image href="cover/crocodylus.jpg" x="40" y="30" width="320" height="320" clip-path="url(#eyc)" preserveAspectRatio="xMidYMid slice"/><text x="200" y="378" class="eyl"><tspan class="lat">Crocodylus siamensis</tspan></text><text x="200" y="396" class="eyc">Siamese crocodile</text></g>
+<g class="ey"><image href="cover/bison.jpg" x="40" y="30" width="320" height="320" clip-path="url(#eyc)" preserveAspectRatio="xMidYMid slice"/><text x="200" y="378" class="eyl"><tspan class="lat">Bison bonasus</tspan></text><text x="200" y="396" class="eyc">European bison</text></g>
+<circle cx="200" cy="190" r="160" fill="none" stroke="#062a3a" stroke-width="2"/>
+</svg>
+<div><h1>Something Looking Back</h1>
+<p class="sub">Four billion years of light, from the first cell that noticed the sun to the faces that stare out of the deep</p></div>
+</header>
+
+<style>
+nav.toc-bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule);display:flex;gap:18px;overflow-x:auto;padding:12px 20px;font-size:14px;white-space:nowrap}
+nav.toc-bar a{color:var(--ink);text-decoration:none;flex:none}nav.toc-bar a:hover{color:var(--acc)}
+@media(max-width:900px){nav.toc-bar{position:static}}
+.front{padding:56px 0 24px}.front h2{font-size:38px;margin-bottom:22px}
+.toc{list-style:none;padding:0;margin:0 0 30px}.toc li{display:flex;gap:12px;padding:7px 0;border-bottom:1px solid var(--rule)}.toc .n{font:600 13px "Instrument Sans",sans-serif;color:var(--acc);width:60px;flex:none;padding-top:4px}@media print{.lp{break-before:page}}.toc a{color:var(--ink);text-decoration:none}.toc .pt{font:600 13px "Instrument Sans",sans-serif;color:var(--sea);border:0;padding-top:22px}
+@media print{.front{break-after:page;padding:0}.front h2{font-size:24pt}.toc li{padding:1.6pt 0;font-size:9.6pt}.toc .pt{padding-top:7pt}}
+</style>
+<nav class="toc-bar" aria-label="Sections"><a href="#preface">Preface</a><a href="#part1">I. Light before eyes</a><a href="#part2">II. Sight without eyes</a><a href="#part3">III. The animal experiment</a><a href="#part4">IV. The ocean looks back</a><a href="#part5">V. Us</a><a href="#epilogue">Epilogue</a><a href="#guide">Field guide</a><a href="#back">Timeline and notes</a><a href="#sources">Sources</a></nav>
+
+<style>.tpage{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:24px 10px;text-align:center;max-width:none}.tpage h2{font-size:44px;margin-bottom:12px}.tpage .ep{margin:0 auto;font:italic 400 clamp(48px,12vw,190px)/.98 Literata,Georgia,serif;letter-spacing:-.015em;color:var(--ink);text-wrap:balance}.tpage .q1,.tpage .q2{display:block}.tpage .q2{margin-top:.4em}.tpage .qa{display:block;margin-top:.9em;font-size:clamp(17px,2.2vw,30px);color:var(--mute)}@media print{.tpage{break-after:page;min-height:0;height:7.3in;padding:0;justify-content:center}.tpage .ep{font-size:58pt;line-height:.98}.tpage .qa{font-size:15pt;margin-top:16pt}}</style>
+<section class="wrap tpage"><p class="ep"><span class="q1">“If thou gaze long into an abyss,</span><span class="q2">the abyss will also gaze into thee.”</span></p><p class="lbl qa">-Friedrich Nietzsche</p></section>
+<section class="wrap front" id="contents">
+<h2>Contents</h2>
+<ul class="toc">
+<li><span class="n">Preface</span><a href="#preface">Eye to eye</a></li>
+<li class="pt">Part one: Light before eyes</li>
+<li><span class="n">1</span><a href="#c1">The first signal</a></li>
+<li><span class="n">2</span><a href="#c2">A molecule that flips</a></li>
+<li><span class="n">3</span><a href="#c3">One cell, one eye</a></li>
+<li class="pt">Part two: Sight without eyes</li>
+<li><span class="n">4</span><a href="#c4">The vegetable watch</a></li>
+<li><span class="n">5</span><a href="#c5">Fungi take aim</a></li>
+<li><span class="n">6</span><a href="#c6">Seeing with the skin</a></li>
+<li class="pt">Part three: The animal experiment</li>
+<li><span class="n">7</span><a href="#c7">The explosion</a></li>
+<li><span class="n">8</span><a href="#c8">Ten ways to build an eye</a></li>
+<li><span class="n">9</span><a href="#c9">A thousand facets</a></li>
+<li><span class="n">10</span><a href="#c10">Our branch</a></li>
+<li class="pt">Part four: The ocean looks back</li>
+<li><span class="n">11</span><a href="#c11">Into the blue</a></li>
+<li><span class="n">12</span><a href="#c12">Faces in the deep</a></li>
+<li class="pt">Part five: Us</li>
+<li><span class="n">13</span><a href="#c13">The human eye</a></li>
+<li><span class="n">14</span><a href="#c14">Losing sight, lending sight</a></li>
+<li><span class="n">Epilogue</span><a href="#epilogue">The return gaze</a></li>
+<li><span class="n">Guide</span><a href="#guide">Twenty-one remarkable eyes</a></li>
+<li><span class="n">Back</span><a href="#back">Timeline, glossary, further reading, sources and list of plates</a></li>
+</ul>
+
+</section>
+
+<style>
+.ch{padding:64px 0 20px}.ch .k{font:600 13px "Instrument Sans",sans-serif;color:var(--acc);margin-bottom:10px}.ch h2{font-size:clamp(34px,6vw,48px);margin-bottom:26px}
+.ch>p:first-of-type::first-letter{font-family:Gloock,serif;float:left;font-size:4.1em;line-height:.82;padding:.06em .08em 0 0;color:var(--sea)}
+.ch h3{font-size:24px;margin:30px 0 12px}
+figure{margin:30px -20px;background:var(--plate);padding:20px;border-radius:2px}figure svg{width:100%;height:auto;display:block}
+figcaption{font-size:14px;line-height:1.45;color:var(--mute);margin-top:12px}figcaption b{color:var(--ink);font-weight:600}
+@media(min-width:900px){figure.wide{margin:34px -110px}}
+.aside{border-left:3px solid var(--acc);padding:4px 0 4px 18px;margin:26px 0;font-style:italic;color:var(--mute)}
+blockquote{margin:24px 0;padding:0 0 0 18px;border-left:3px solid var(--sea);font-style:italic}
+@media print{.ch{break-before:page;padding:0}.ch .k{font-size:9pt}.ch h2{font-size:26pt;margin-bottom:16pt}.ch h3{font-size:14pt;margin:14pt 0 6pt}figure{margin:12pt 0;padding:10pt;break-inside:avoid}figcaption{font-size:8.4pt}.aside{margin:12pt 0}}
+.part{background:var(--deep);color:#e9f4f7;padding:90px 20px;margin-top:60px}.part .in{max-width:680px;margin:0 auto}.part .k{font:600 14px "Instrument Sans",sans-serif;color:#ff8a6d}.part h2{font-size:clamp(44px,8vw,72px);color:#fff;margin:10px 0 22px}.part p{color:#bcd9e2;font-size:19px;font-style:italic}.part svg{width:100%;max-width:520px;height:auto;margin-top:26px}
+@media print{.part{page:bleed;height:9in;margin:0;padding:1.6in .7in;break-before:page;break-after:page}.part h2{font-size:38pt}.part p{font-size:12pt}}
+</style>
+
+<section class="wrap ch" id="preface">
+<div class="k">Preface</div>
+<h2>Eye to eye</h2>
+<div class="listen"><span>Listen to the preface</span><audio controls preload="none" src="audio/00.mp3" aria-label="Listen to the preface, read aloud"></audio></div>
+<p>I was watching a nature documentary. That is how this book began.</p>
+<p>The camera drifted toward a big, blotchy fish called a grouper. The grouper was hanging in blue water, minding its own business. Then it rolled one eye in its socket and looked at me. Not its head. Just the eye.</p>
+<p>I would like to report that I felt nothing. I felt plenty. The fish did not look like a person. But its eye did.</p>
+<p>Once you notice this, you cannot stop noticing it. The octopus looks at you like a loan officer. A gray whale has an eye the size of a grapefruit, and it is the eye of a patient old aunt who has seen everything and forgiven most of it. Seals have the eyes of spaniels. Triggerfish have the eyes of men who sell watches out of their coats.</p>
+<p>Even the squid has an eye an eye doctor would recognize. Cornea, iris, lens, retina, all where they ought to be. And the last ancestor we shared with the squid was a sort of worm that lived more than half a billion years ago. A worm! Imagine that.</p>
+<p>So here is the question. Why do so many eyes look like ours?</p>
+<p>The honest answer goes back a long way. Further back than fish. Further back than squid. Further back than animals, even. The story of the eye starts with one molecule catching one particle of light inside one cell. That happened billions of years before anything had a face to put an eye in.</p>
+<p>So that is where this book starts. With light, and with the first cells that figured out what to do with it.</p>
+<p>Then the book goes somewhere most books about eyes do not go. It visits plants and fungi and microbes. They have no eyes at all, and they sense light anyway, and they are very good at it. A sunflower has more kinds of light detector than you do. A fungus that lives on cow dung aims at the sun with a living lens and shoots its spores at it. I am not making this up.</p>
+<p>After that come the animals. There was an arms race in the Cambrian seas, and eyes came out of it in a geological eye-blink. Nature has found a dozen or so ways to build an eye, and we will look at them. Then we go down into the ocean, where the strange and the familiar bump into each other in the dark.</p>
+<p>A word about how this book was made. The science comes from scientists. Where they disagree, I say so. Where the numbers are solid, I give them. Where they are wobbly, I say they are wobbly.</p>
+<p>The pictures are diagrams, not portraits. They show how things work, which is usually more interesting than how things look. There is a timeline and a glossary and a reading list at the back, for people who like that sort of thing. I like that sort of thing.</p>
+<p>As for the grouper: it was probably not sizing me up. Or maybe it was. By the end of this book you may be better able to decide. You may also care less about the answer. That would be fine with me.</p>
+</section>
+
+<section class="part" id="part1"><div class="in">
+<div class="k">Part one</div>
+<h2>Light before eyes</h2>
+<p>For three billion years the only living things on the planet were single cells. Many of them could already tell light from dark. A few could tell where the light was coming from. Nobody gave them medals.</p>
+<svg viewBox="0 0 520 200" aria-hidden="true"><g fill="none" stroke="#7cc6df" stroke-width="1.2"><path d="M0 60 H520" stroke-dasharray="3 6"/><circle cx="90" cy="130" r="22"/><circle cx="90" cy="130" r="6" fill="#ff5a36" stroke="none"/><ellipse cx="250" cy="140" rx="34" ry="18"/><path d="M216 140 q-26 -6 -40 10"/><circle cx="268" cy="134" r="5" fill="#ff5a36" stroke="none"/><path d="M400 110 c30 0 40 40 0 50 c-30 -4 -30 -46 0 -50Z"/><circle cx="410" cy="126" r="4" fill="#ff5a36" stroke="none"/><path d="M60 0 L90 108 M250 0 L262 122 M440 0 L412 120" stroke="#fff" opacity=".4"/></g></svg>
+</div></section>
+
+<section class="wrap ch" id="c1">
+<div class="k">Chapter 1</div>
+<h2>The first signal</h2>
+<div class="listen"><span>Listen to this chapter</span><audio controls preload="none" src="audio/01.mp3" aria-label="Listen to this chapter, read aloud"></audio></div>
+<p>Before there was anything to see, there was something to see with. Here is what I mean.</p>
+<aside class="dyk" aria-label="Did you know?"><div class="q"><svg viewBox="0 0 22 14" aria-hidden="true"><path d="M1 7Q11-3 21 7Q11 17 1 7Z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="11" cy="7" r="3" fill="currentColor"/></svg>Did you know?</div><p>The light reaching your eye left the surface of the sun about eight minutes ago.</p><p>But the energy in it is much older. It was made in the sun’s core and spent a very long time bumping its way out. Estimates run from a few thousand years to more than a million, depending on the model. The figure most often quoted is about 170,000 years. Old news, delivered fast.</p></aside>
+<p>The sun poured energy onto the young Earth for hundreds of millions of years before there was any life to enjoy it. The energy came in tiny packets called photons. Every photon carried two gifts.</p>
+<p>The first gift was food. Light can be eaten.</p>
+<p>The second gift was news. Light tells you about the world.</p>
+<p>Life found both gifts. The story of the eye is the story of the news slowly getting separated from the food.</p>
+<p>Now, what is light? A photon is a packet of electromagnetic energy. How much punch it carries depends on its wavelength. Short wavelengths, like ultraviolet, hit hard enough to break chemical bonds, including the ones in DNA. That is what a sunburn is. Long wavelengths, like infrared and radio, hit so softly that mostly they just warm things up.</p>
+<p>In between is a narrow band, from about 400 to 700 billionths of a meter. Photons in that band are strong enough to nudge a molecule from one shape to another, but not strong enough to smash it.</p>
+<p>We call that band “visible light.” That gets things backwards. The light is not visible because it is special. Eyes were built to use it because it does useful chemistry without doing damage. The light came first. The eyes came to it.</p>
+<p>There is a second reason the window sits where it does. The reason is water. Life almost certainly began in water, and water is fussy about what it lets through. It swallows infrared within centimeters. It soaks up ultraviolet within meters. But it lets blue-green light through like a friendly doorman. In the clearest ocean, a little sunlight still gets nearly a kilometer down.</p>
+<p>If you lived in the sea back then, the only light worth building a detector for was the light the water would let in. Four billion years later, your eyes are tuned to that same band. You are wearing a souvenir from ancestors who could not have looked at anything else. Imagine that.</p>
+
+<figure class="wide">
+<svg viewBox="0 0 760 330" role="img" aria-label="Diagram of how deep different colors of sunlight reach in clear ocean water">
+<defs><linearGradient id="sp" x1="0" x2="1"><stop offset="0" stop-color="#7a3cff"/><stop offset=".18" stop-color="#2d6bff"/><stop offset=".36" stop-color="#14b6c9"/><stop offset=".52" stop-color="#3fc35c"/><stop offset=".68" stop-color="#f2d22e"/><stop offset=".84" stop-color="#ff8a2a"/><stop offset="1" stop-color="#e3261f"/></linearGradient></defs>
+<rect x="150" y="28" width="460" height="18" fill="url(#sp)"/>
+<text x="150" y="20">400 nm</text><text x="560" y="20">700 nm</text><text x="20" y="42">Visible light</text>
+<text x="20" y="80" class="m">Ultraviolet: damages DNA</text><text x="620" y="80" class="m">Infrared: mostly heat</text>
+<line x1="20" y1="96" x2="740" y2="96" class="l"/><text x="20" y="114">Sea surface</text>
+<g opacity=".9"><rect x="152" y="98" width="62" height="60" fill="#7a3cff" opacity=".35"/><rect x="214" y="98" width="66" height="170" fill="#2d6bff" opacity=".35"/><rect x="280" y="98" width="70" height="200" fill="#14b6c9" opacity=".4"/><rect x="350" y="98" width="70" height="140" fill="#3fc35c" opacity=".35"/><rect x="420" y="98" width="64" height="70" fill="#f2d22e" opacity=".4"/><rect x="484" y="98" width="62" height="34" fill="#ff8a2a" opacity=".4"/><rect x="546" y="98" width="64" height="14" fill="#e3261f" opacity=".45"/></g>
+<text x="20" y="150" class="m">Tens of meters</text><text x="20" y="235" class="m">Hundreds of meters</text><text x="20" y="300" class="m">Deepest reach</text>
+<path d="M310 300 v18" class="ao"/><text x="322" y="318">Blue-green light goes deepest</text>
+<text x="560" y="140" class="m">Red is gone</text><text x="560" y="156" class="m">within meters</text>
+</svg>
+<figcaption><b>Plate 1. The water window.</b> Seawater filters sunlight by color. Red and orange are absorbed near the surface, while blue-green light reaches furthest. Depths are schematic; in clear ocean water a faint blue glow persists to roughly 1,000 meters.</figcaption>
+</figure>
+
+<h3>Eat the light or read it?</h3>
+<p>The first living things to use sunlight used it for lunch. The oldest convincing evidence of photosynthesis is about 3.4 billion years old. Later the cyanobacteria learned to split water and give off oxygen, and they changed the air of the whole planet. Nobody asked them to. They just did it.</p>
+<p>But a cell that lives on light has a problem. Too little light, and it starves. Too much, and ultraviolet radiation wrecks it. A cell like that would do very well to know where the light is, and how strong it is, and to be able to move.</p>
+<p>This is the important part, so I will say it slowly. Take a molecule that soaks up light for energy. Connect it not to the cell’s power plant but to the cell’s steering wheel. Now it is not a meal. It is a sensor.</p>
+<p>Biologists call the result phototaxis. It means swimming toward light or away from it. It needs no brain. It needs no nerve. It does not even need a second cell. It needs only this: a photon turns into a signal, and the signal turns into a change of course.</p>
+<p>Light can tell you something else, too. It can tell you what time it is. The sun comes up and goes down more reliably than anything else in nature, and almost every kind of life has used it to set an internal clock. Cyanobacteria were among the first organizms shown to keep time this way. They run their chemistry on a 24-hour cycle even when you shut them in a room where nothing ever changes. A sense that tells you when it is, as well as where the light is, turned out to be one of the best ideas biology ever had.</p>
+<p>You have this sense too. Your retina contains light detectors whose main job is not to make pictures at all. Their job is to tell your brain’s clock what time of day it is. You did not know that. Now you do.</p>
+<p>So there are three jobs a light sensor can do. Here they are, from easiest to hardest.</p>
+<p>Job one: <i>Is there light?</i> That takes one detector.</p>
+<p>Job two: <i>Where is the light?</i> That takes a detector with a shade on one side, so it responds more to light from one direction than from another.</p>
+<p>Job three: <i>What is out there?</i> That takes a lot of detectors, each looking in a slightly different direction, and some way of adding up their reports into a picture.</p>
+<p>Every eye on Earth sits somewhere on that ladder. Single cells made it to the second rung. At least one of them seems to have made it to the third. Not bad for something you would need a microscope to insult.</p>
+<div class="aside">Every eye in this book does one of three jobs. It notices light, or it finds light, or it makes a picture out of light. The history of seeing is the long, slow climb from the first job to the third.</div>
+</section>
+
+<section class="wrap ch" id="c2">
+<div class="k">Chapter 2</div>
+<h2>A molecule that flips</h2>
+<div class="listen"><span>Listen to this chapter</span><audio controls preload="none" src="audio/02.mp3" aria-label="Listen to this chapter, read aloud"></audio></div>
+<aside class="dyk" aria-label="Did you know?"><div class="q"><svg viewBox="0 0 22 14" aria-hidden="true"><path d="M1 7Q11-3 21 7Q11 17 1 7Z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="11" cy="7" r="3" fill="currentColor"/></svg>Did you know?</div><p>Rhodopsin used to be called “visual purple.” A fresh retina kept in the dark is a rosy purple, and it bleaches pale in the light.</p><p>In 1878 a German physiologist named Wilhelm Kühne used that bleaching to fix the last image a rabbit saw, a window, onto its retina. He called it an optogram. It was a photograph taken with an eye.</p></aside>
+<p>Suppose you could shrink down to the size of a protein and stand inside a rod cell of your own retina. You would find it stacked with membranes, hundreds of them, like coins in a tube.</p>
+<p>Stuck in those membranes are billions of copies of one protein. It is called rhodopsin. Each copy is a chain of about 350 amino acids, folded into seven columns that cross the membrane back and forth. Together the columns make a sort of barrel.</p>
+<p>Tucked inside the barrel, held by a chemical bond, is a small molecule called retinal. It is made from vitamin A. Retinal is where seeing begins.</p>
+<p>Retinal is a chain with a kink in it. When a photon with the right amount of energy hits it, the kink straightens. This takes about 200 femtoseconds. A femtosecond is a millionth of a billionth of a second. It is one of the fastest things a living thing does.</p>
+<p>The straightened retinal no longer fits its barrel. So the protein shifts its shape, and that shift is the signal. Everything else about seeing comes after that. The electrical pulse in your optic nerve. Your recognizing a friend's face across a crowded room. All of it is downstream of one little molecule straightening its back.</p>
+
+<figure>
+<svg viewBox="0 0 640 300" role="img" aria-label="Diagram of an opsin protein with seven helices crossing a membrane, and retinal changing from bent to straight when it absorbs light">
+<rect x="30" y="90" width="300" height="120" class="p"/><line x1="30" y1="90" x2="330" y2="90" class="t"/><line x1="30" y1="210" x2="330" y2="210" class="t"/>
+<text x="34" y="82" class="m">Outside the cell</text><text x="34" y="228" class="m">Inside the cell</text>
+<g class="so"><rect x="52" y="70" width="26" height="160" rx="13"/><rect x="88" y="70" width="26" height="160" rx="13"/><rect x="124" y="70" width="26" height="160" rx="13"/><rect x="160" y="70" width="26" height="160" rx="13"/><rect x="196" y="70" width="26" height="160" rx="13"/><rect x="232" y="70" width="26" height="160" rx="13"/><rect x="268" y="70" width="26" height="160" rx="13"/></g>
+<path d="M130 150 l14 -10 l14 10 l14 -10 l12 14 l14 -6" class="ao"/>
+<text x="120" y="262">Opsin: seven helices, one retinal</text>
+<path d="M200 20 l-30 110" class="ao" stroke-dasharray="4 4"/><text x="206" y="26">Photon</text>
+<text x="380" y="70" class="m">Before</text>
+<path d="M380 110 l24 -16 l24 16 l24 -16 l18 22 l22 -14" class="ao"/>
+<text x="380" y="140">Bent (11-cis)</text>
+<path d="M470 168 v20 m-6 -6 l6 6 l6 -6" class="l"/>
+<text x="380" y="210" class="m">After, in 200 femtoseconds</text>
+<path d="M380 245 l24 -16 l24 16 l24 -16 l24 16 l24 -16" class="ao"/>
+<text x="380" y="280">Straight (all-trans): the signal</text>
+</svg>
+<figcaption><b>Plate 2. The switch at the bottom of every animal eye.</b> An opsin protein threads seven times through the cell membrane and cradles a molecule of retinal. Light straightens the retinal, the protein changes shape, and the cell responds.</figcaption>
+</figure>
+
+<h3>Two families, one trick</h3>
+<p>Here is the remarkable thing. This design is everywhere. Proteins built on the seven-column plan, holding retinal, are found in all three great kingdoms of life: bacteria, archaea and eukaryotes. But they come in two families. The two families use the same trick, and they are related distantly, if at all.</p>
+<p>The first family is called the microbial, or type I, rhodopsins. It was discovered in 1971 in the purple membranes of <i>Halobacterium salinarum</i>. That is an archaeon that lives in brine pools so salty they turn pink. Its bacteriorhodopsin is a pump. Every photon pushes a proton across the membrane, and the cell uses the pressure that builds up to make energy.</p>
+<p>The same microbe carries two more rhodopsins that do not pump anything. They are sensors. They tell the cell’s swimming motor whether to keep going or back up. So in one tiny pink microbe you can see the whole story. Some light is lunch. Some light is news.</p>
+<p>Microbial rhodopsins turned out to be much more than a curiosity of salt ponds. In 2000, scientists sequencing DNA out of seawater found a rhodopsin gene in a common ocean bacterium. They named the protein proteorhodopsin. Since then it has turned up in an enormous range of ocean microbes. By some estimates these simple light pumps catch a share of the sunlight falling on the sea that rivals what algae catch with chlorophyll.</p>
+<p>The genes have even turned up in giant viruses that infect plankton. So some viruses may be carrying light-harvesting kits from one host to another, like door-to-door salesmen. Nobody knows for sure.</p>
+<p>The second family is the type II rhodopsins, also called opsins. These belong to animals. They are in your rods and your cones. They use the same flip of the same retinal, but they do not pump anything. Instead the changed protein sets off a cascade of other molecules inside the cell, and the cascade makes the signal enormous. One photon caught by one rhodopsin can close hundreds of tiny gates in the cell’s membrane.</p>
+<p>That is why a human being who has sat long enough in total darkness can, in a laboratory, report a flash of just a handful of photons. A handful! You are more sensitive than you think.</p>
+<p>Do the two families share an ancestor? People still argue about it. Their protein sequences are barely alike. Some biologists think the seven-columns-and-a-retinal design was invented twice. If so, it is one of the most impressive cases of convergence in biology. It is also an early taste of something this book will keep telling you. When evolution faces the same physical problem twice, it tends to come up with the same answer.</p>
+
+<h3>The other light sensors</h3>
+<p>Rhodopsins are not the only way to catch a photon. Life has invented several other families of light-sensing protein. Each is built around a different light-catching molecule, and each is suited to a different job. They matter here because they are how most living things sense light, including every plant and every fungus.</p>
+<p>Cryptochromes and their cousins, the photolyases, use a pigment called a flavin to catch blue and ultraviolet light. Photolyases are repair crews. They use the energy of light to fix ultraviolet damage in DNA. Cryptochromes seem to have evolved from them, giving up repair work for signaling. Now they help set the daily clocks of plants, insects and mammals.</p>
+<p>LOV-domain proteins also use a flavin, and they sense blue light in bacteria, algae, plants and fungi. Phytochromes sense red and far-red light, using a pigment related to the ones that color a bruise. BLUF proteins, xanthopsins and a plant protein called UVR8 round out the list. Across the tree of life, every lineage has taken a few tools out of this kit and put them together in its own way.</p>
+<p>The kit is old. Several of these families are found in bacteria, so they must go back billions of years. That means the parts for seeing were lying around long before there was anything like an eye. What came later was the carpentry: arranging the detectors, shading them, and focusing light onto them.</p>
+</section>
+
+<section class="wrap ch" id="c3">
+<div class="k">Chapter 3</div>
+<h2>One cell, one eye</h2>
+<div class="listen"><span>Listen to this chapter</span><audio controls preload="none" src="audio/03.mp3" aria-label="Listen to this chapter, read aloud"></audio></div>
+<p>A cell is a few thousandths of a millimeter across. That seems much too small to know which direction the light is coming from. A photon arriving from the left and one arriving from the right would land in almost the same spot.</p>
+<p>And yet single cells have solved this problem in at least three clever ways. One of them turns the whole cell into a lens.</p>
+
+<h3>The bacterium as a lens</h3>
+<p>In 2016 a team was studying a cyanobacterium called <i>Synechocystis</i>. It is a little ball about three thousandths of a millimeter wide. The scientists noticed something odd. When light came from one side, the cells crept toward it on hairlike legs called pili. There seemed to be no way for so small a thing to tell direction.</p>
+<p>The answer was optics. The cell is round, and it is a little denser than the water around it. So it bends incoming light like a glass bead does, and focuses it into a bright spot on the far side of the cell. The cell senses that bright spot and moves away from it. Which is to say, it moves toward the light.</p>
+<p>The whole bacterium is a microscopic eyeball. The cell is the lens. Its own skin is the retina. Imagine that.</p>
+
+<h3>The eyespot</h3>
+<p>The second solution is shade. The green alga <i>Chlamydomonas</i> is one cell that swims with two whiplike tails called flagella. Near its front is an orange-red spot called the eyespot. The eyespot is a stack of tiny droplets full of carotenoid pigment. It sits inside the chloroplast, just under a patch of the cell membrane studded with light-sensitive proteins.</p>
+<p>The pigment shades those sensors from light coming through the cell, and it reflects light back onto them from outside. So the sensors respond strongly to light on one side and weakly to light on the other.</p>
+<p>The cell spins as it swims. So as the eyespot sweeps past the light, the signal flickers, and the cell adjusts its two flagella to steer toward the light. A spinning detector with a shade on one side is a direction finder. That is all it takes.</p>
+<p>The proteins under that eyespot deserve a footnote, because they come back at the end of this book. They are microbial rhodopsins of an unusual kind. They are gates. When light hits them they open a little pore, and charged particles rush into the cell.</p>
+<p>Scientists named them channelrhodopsins in the early 2000s. A few years later, neuroscientists realized that if they put the gene for one into a nerve cell, they could make that nerve cell fire with a flash of light. So a sensor that evolved to steer an alga around a pond has become one of the most powerful tools in modern biology. As Chapter 14 will tell you, it has also given a measure of sight back to a blind man.</p>
+<p><i>Euglena</i>, which you may have met in a school microscope, has a red eyespot too. It uses a different light-sensing enzyme, sitting at the base of its tail. Eyespots have evolved separately in several lines of algae. The idea is simple enough to be invented more than once.</p>
+
+<figure class="wide">
+<svg viewBox="0 0 790 330" role="img" aria-label="Three single-celled organizms that sense the direction of light: a bacterium focusing light like a lens, an alga with a pigmented eyespot, and a dinoflagellate with a camera-like ocelloid">
+<text x="30" y="24">A. Synechocystis: the cell is the lens</text>
+<g><path d="M20 70 H120 M20 110 H120 M20 150 H120" class="ao"/><circle cx="160" cy="110" r="44" class="so"/><path d="M120 70 Q160 82 198 110 M120 150 Q160 138 198 110" class="ao"/><circle cx="200" cy="110" r="6" class="a"/><path d="M118 196 h-40 m8 -6 l-8 6 l8 6" class="l"/><text x="30" y="222" class="m">Bright spot on far side;</text><text x="30" y="238" class="m">cell moves away from it,</text><text x="30" y="254" class="m">toward the light</text></g>
+<text x="280" y="24">B. Chlamydomonas: the shaded spot</text>
+<g><ellipse cx="370" cy="130" rx="54" ry="74" class="so"/><path d="M350 58 q-20 -30 -48 -34 M390 58 q20 -30 48 -34" class="l"/><g class="a"><circle cx="418" cy="112" r="4"/><circle cx="418" cy="122" r="4"/><circle cx="418" cy="132" r="4"/><circle cx="418" cy="142" r="4"/></g><path d="M500 126 H430" class="ao"/><text x="438" y="168" class="m">Eyespot: pigment</text><text x="438" y="184" class="m">shades and reflects</text><path d="M330 214 a40 14 0 1 0 80 0" class="l"/><path d="M406 206 l6 8 l-10 2" class="l"/><text x="300" y="244" class="m">The cell spins as it swims,</text><text x="300" y="260" class="m">so the signal flickers</text></g>
+<text x="540" y="24">C. Warnowiid: the ocelloid</text>
+<g><ellipse cx="640" cy="160" rx="70" ry="110" class="t"/><circle cx="640" cy="92" r="28" class="so"/><path d="M612 92 a28 28 0 0 0 56 0" class="s" opacity=".25"/><path d="M606 140 q34 24 68 0 l-6 28 q-28 16 -56 0Z" class="a" opacity=".85"/><path d="M640 20 V60" class="ao"/><text x="676" y="86">Lens</text><text x="682" y="104" class="m">(cornea from</text><text x="682" y="118" class="m">mitochondria)</text><text x="682" y="158">Retinal body</text><text x="682" y="174" class="m">(from plastids)</text><text x="584" y="300" class="m">Lens and retina in one cell</text></g>
+</svg>
+<figcaption><b>Plate 3. Single cells that sense direction.</b> A: a spherical cyanobacterium focuses light like a glass bead. B: a pigmented eyespot shades light-sensitive proteins on one side of a swimming alga. C: a warnowiid dinoflagellate builds a lens and a pigmented "retina" inside one cell.</figcaption>
+</figure>
+
+<h3>The eye inside a cell</h3>
+<p>The third solution is the most astonishing thing in this book. It belongs to a group of ocean plankton called warnowiid dinoflagellates. They are single cells. They are rare and fragile and almost impossible to grow in a laboratory, so most of what we know comes from catching them one at a time out of the sea.</p>
+<p>Inside each one is a thing called an ocelloid. It has a clear, rounded lens at the front. Behind the lens is a cup of dark pigment, arranged in layers, called the retinal body. Under a microscope it looks for all the world like a camera eye, shrunk down to fit inside one cell.</p>
+<p>When biologists first described the ocelloid, early in the twentieth century, some of them refused to believe it. A few said the cells must have swallowed the eye of some small animal.</p>
+<p>In 2015 a team sequenced the ocelloid’s parts and made three-dimensional pictures of it, and that settled things. The ocelloid belongs to the cell. It is built out of spare parts. The layer that acts like a cornea is made from a network of mitochondria, the cell’s power plants. The retinal body is made from plastids, the descendants of photosynthetic bacteria that dinoflagellates took in long ago.</p>
+<p>In other words, this creature built a camera out of parts that originally evolved for making energy and for photosynthesis. It is like building a telescope out of a toaster and a houseplant.</p>
+<p>What does a single cell do with a camera? Nobody is sure. Warnowiids are predators. They eat other dinoflagellates, and many of those are transparent but twist light as it passes through them. One good guess is that the ocelloid helps spot that kind of prey.</p>
+<p>Whatever it is for, the ocelloid makes a point that runs through the rest of this book. The camera eye, a lens focusing light onto a layer of pigmented sensors, is not some quirk of animals with backbones. It is close to inevitable. Physics rewards it. Give life enough time and the right raw materials, and it keeps inventing the camera eye again, even inside a single cell.</p>
+</section>
+
+<section class="part" id="part2"><div class="in">
+<div class="k">Part two</div>
+<h2>Sight without eyes</h2>
+<p>Most living things on Earth have no eyes. That does not mean they are blind. Plants and fungi and many animals read light with their stems and stalks and skin. Some of them have more kinds of light sensor than you do. Think about that the next time you mow the lawn.</p>
+<svg viewBox="0 0 520 200" aria-hidden="true"><g fill="none" stroke="#7cc6df" stroke-width="1.3"><path d="M120 200 V110 q0 -30 24 -50"/><path d="M144 60 q20 -4 28 -18 q-22 -2 -28 18Z"/><path d="M120 140 q-24 -10 -34 -30 q24 2 34 30Z"/><path d="M330 200 V90"/><ellipse cx="330" cy="76" rx="12" ry="16"/><circle cx="330" cy="54" r="10" fill="#ff5a36" stroke="none"/><path d="M430 200 q-6 -40 10 -70 q16 -28 4 -60"/><path d="M200 10 L150 56 M380 0 L336 40" stroke="#fff" opacity=".4"/></g></svg>
+</div></section>
+
+<section class="wrap ch" id="c4">
+<div class="k">Chapter 4</div>
+<h2>The vegetable watch</h2>
+<div class="listen"><span>Listen to this chapter</span><audio controls preload="none" src="audio/04.mp3" aria-label="Listen to this chapter, read aloud"></audio></div>
+<p>In 1880 Charles Darwin was old and famous. That year he published a book with his son Francis about something that seemed a long way from evolution. It was about how plants move.</p>
+<p>One of their experiments used seedlings of canary grass. They grew the seedlings in a dim room lit from one side. As expected, the young shoots bent toward the light. Then the Darwins put tiny caps over the very tips of some of the seedlings. Those shoots stopped bending. This was strange, because the light still fell on the lower part of the stem, and that was where the bending actually happened.</p>
+<p>The tip was seeing, the Darwins decided, and somehow telling the rest of the shoot what to do. It took another half a century to find out what the “somehow” was. It is a plant hormone called auxin. Auxin moves to the shady side of the stem and makes that side grow faster, and that tilts the shoot toward the sun.</p>
+<p>A plant cannot walk out of the shade. So it has bet its whole life on reading light correctly. It has to know which way is up, and which way the sun is, and whether some competitor is shading it, and what time of day it is, and what season of the year. It answers every one of those questions with light.</p>
+<p>To do this it has evolved a sensory system that is, in its own way, richer than ours. Thale cress is a little weed that plant biologists use the way other biologists use laboratory mice. It has more than a dozen different photoreceptor proteins. Humans have four kinds in their rods and cones, plus melanopsin. The weed wins.</p>
+
+<h3>Seeing the neighbors</h3>
+<p>The most important of a plant’s detectors is phytochrome. It comes in two forms that flip back and forth. Red light switches it on. Far-red light, which is just past what human eyes can see, switches it off again.</p>
+<p>That sounds like a dull detail. It is not. Think about what a leaf does to sunlight. Chlorophyll gobbles up red light for photosynthesis, but it lets far-red light pass through or bounce off. So light that has gone through other leaves, or bounced off them, is short on red and long on far-red.</p>
+<p>By measuring the ratio between the two, a plant can tell whether it is out in the open or stuck under a canopy. It can even tell that neighbors are growing close by before they cast any actual shade. It can feel them coming.</p>
+<p>What the plant does about it is called shade avoidance. Anybody who has grown seedlings on a windowsill has seen it. Long, spindly stems. Small, pale leaves. A desperate rush upward. It is a gamble. The plant spends everything on height, hoping to get above its rivals. Crop breeders have spent decades fighting this, because a field of wheat that wastes its energy racing itself upward makes less grain. A field of wheat, racing itself. Imagine that.</p>
+<p>Phytochrome also keeps time. In the dark it slowly switches itself off. So the amount still switched on in the morning tells the plant how long the night was. Add an internal clock, and a plant can measure the length of the days quite precisely and flower in the right season.</p>
+<p>Chrysanthemums flower when the nights get longer in the fall. You can stop them from blooming with a short flash of red light in the middle of the night. The flash resets the measurement, and the plant concludes that the night was short. You have lied to a chrysanthemum, and it believed you.</p>
+
+<figure class="wide">
+<svg viewBox="0 0 760 320" role="img" aria-label="Diagram of a plant's light sensors: blue-light sensors bending the shoot tip, phytochrome reading red and far-red light reflected by neighboring leaves, and a clock reading day length">
+<line x1="20" y1="290" x2="740" y2="290" class="l"/>
+<g><path d="M140 290 V170 q0 -40 30 -70" class="l"/><path d="M170 100 q14 -4 22 -20 q-20 -2 -22 20Z" class="so"/><path d="M140 220 q-30 -6 -42 -30 q30 0 42 30Z" class="so"/><circle cx="172" cy="96" r="7" class="a"/><path d="M300 60 L190 92" class="ao" stroke-dasharray="5 4"/><text x="214" y="56">Blue light</text><text x="30" y="40">Phototropins in the tip</text><text x="30" y="56" class="m">bend the shoot toward light</text></g>
+<g><path d="M440 290 V130" class="l"/><path d="M440 160 q-40 -10 -56 -40 q40 2 56 40Z M440 200 q40 -10 56 -40 q-40 2 -56 40Z" class="so"/><path d="M560 290 V80 M560 120 q-44 -14 -60 -44 q44 4 60 44Z M560 160 q44 -10 60 -40 q-44 2 -60 40Z" class="so"/><path d="M560 120 q-44 -14 -60 -44 q44 4 60 44Z" class="s" opacity=".25"/><path d="M530 100 L452 150" stroke="#b3261e" stroke-width="2.2" stroke-dasharray="2 4" fill="none"/><text x="350" y="40">Phytochrome reads red : far-red</text><text x="350" y="56" class="m">Light reflected from a neighbor's leaf</text><text x="350" y="72" class="m">is rich in far-red, a warning of shade</text><text x="430" y="312" class="m">Response: grow tall, fast</text></g>
+<g><circle cx="680" cy="190" r="40" class="l"/><path d="M680 150 a40 40 0 0 1 0 80Z" class="i" opacity=".85"/><path d="M680 190 V162 M680 190 L700 200" class="ao"/><text x="630" y="122">Clock</text><text x="630" y="256" class="m">Night length sets</text><text x="630" y="272" class="m">flowering time</text></g>
+</svg>
+<figcaption><b>Plate 4. How a plant reads light.</b> Blue-light sensors steer growth toward the sun. Phytochrome compares red with far-red light to detect neighbors before they cast shade. The same sensor, with the plant's clock, measures the length of the night and so the season.</figcaption>
+</figure>
+
+<h3>Blue, ultraviolet and the question of plant eyes</h3>
+<p>Blue light is handled by other sensors. Phototropins are the ones behind the Darwins’ bending seedlings. They also open the little pores on leaves in the morning. And they shuffle chloroplasts around inside cells, bringing them up to the surface in dim light and turning them edgewise in harsh light, like window blinds.</p>
+<p>Cryptochromes help set the plant’s clock, and they decide when a seedling stops stretching and starts making leaves. UVR8, discovered only in the 2000s, detects ultraviolet-B light and tells the plant to make sunscreen pigments. In short, a plant has a sensor for nearly every part of sunlight that matters to it.</p>
+<p>Can a plant see a picture? The question sounds absurd, but serious botanists have asked it. In 1905 an Austrian botanist named Gottlieb Haberlandt suggested that the dome-shaped cells on the surface of some leaves work like lenses. They would focus light onto the floor of the cell and let the leaf sense which way it was facing.</p>
+<p>The idea was mostly forgotten for a century. Then the lens-shaped bacterium in Chapter 3 showed that cells really can use their own shape as optics, and people dusted Haberlandt off.</p>
+<p>Stranger still, a Chilean climbing vine called <i>Boquila trifoliolata</i> has been reported to change the shape of its leaves to copy whatever plant it is climbing on. One researcher has suggested that this might involve some kind of vision. Most botanists are skeptical. Other explanations, such as chemical signals or microbes passed from plant to plant, are at least as likely.</p>
+<p>A sensible rule is that any claim of plant vision is unproven until somebody proves it. But it is also fair to say the question is no longer silly.</p>
+<p>What nobody doubts is this. Plants have been reading light, and reading it very well, for as long as there have been plants. They were watching the sky about 470 million years ago, when they first crept up onto land. That was long before there were any land animals to look back at them.</p>
+</section>
+
+<section class="wrap ch" id="c5">
+<div class="k">Chapter 5</div>
+<h2>Fungi take aim</h2>
+<div class="listen"><span>Listen to this chapter</span><audio controls preload="none" src="audio/05.mp3" aria-label="Listen to this chapter, read aloud"></audio></div>
+<p>Fungi are closer relatives of animals than of plants. This surprises most people. The common ancestor of mushrooms and human beings lived perhaps a billion years ago. It seems to have passed on to both of us a taste for living off other living things instead of off sunlight.</p>
+<p>A fungus does not need light for food. But fungi are very sensitive to light anyway, because light tells them two things they badly need to know. Which way is out? And what time is it?</p>
+<p>The best-studied fungal light sensor belongs to <i>Neurospora</i>, the orange bread mold that geneticists have worked to death since the 1940s. Its main blue-light sensor is a protein called White Collar-1. It got that name because mutants without it fail to make orange pigment in the collar of growth where the mold meets the light.</p>
+<p>White Collar-1 is a LOV-domain protein, one of the flavin sensors from Chapter 2. It is both an eye and a clock. When light arrives it switches on the genes for sunscreen pigments, and it is a central part of the mold’s daily rhythm. Fungi also carry phytochromes and cryptochromes and even opsins. They borrow freely from life’s general toolbox, like everybody else.</p>
+
+<h3>The living lens</h3>
+<p>For taking aim, the champions are two fungi that have turned their own bodies into optical instruments.</p>
+<p>The first is <i>Phycomyces</i>, a pin mold that sends up stalks several centimeters tall to carry its spores. Each stalk is one giant cell, clear and shaped like a tube. When light falls on it from one side, the curved wall acts as a lens. It squeezes the light into a bright stripe on the far side. More light on the far side means faster growth on that side, which tilts the stalk toward the light. It is the same physics as the lens-shaped bacterium, made a thousand times bigger.</p>
+<p>Max Delbrück was a physicist who turned biologist and won a Nobel Prize for work on viruses. He spent much of the second half of his career on <i>Phycomyces</i>. He thought it was a sense organ simple enough to understand completely. It turned out to be more complicated than he hoped. Things usually are. The stalk can respond to light across a range of brightness of about a billionfold, which is about as good as a human eye.</p>
+<p>The second is <i>Pilobolus</i>, the hat-thrower fungus. It grows on the dung of grazing animals. Its problem is a practical one. Its spores have to end up on the grass, away from the dung, so that a cow will eat them and leave them in fresh dung somewhere else. That is the whole circle of life for <i>Pilobolus</i>, and it is no worse than some.</p>
+<p>Its solution is to shoot. Each fruiting body is a stalk with a swollen, clear bulb on top, and a black cap of spores perched on the bulb. The bulb is a lens. It focuses light onto a light-sensitive patch at its base. The stalk keeps growing until the bright spot is centered, and at that point the whole thing is pointing at the sun.</p>
+<p>Then pressure builds inside the bulb until it bursts. The spore cap goes flying at an acceleration of tens of thousands of times the force of gravity. It is one of the fastest launches in nature, and it can carry the cap up to two meters. Aiming at the brightest part of the sky is a reliable way to shoot over the surrounding grass instead of into it. Nobody taught it that.</p>
+
+<figure>
+<svg viewBox="0 0 660 330" role="img" aria-label="Two fungi that use their own bodies as lenses: Phycomyces stalk bending to light and Pilobolus aiming its spore cap at the sun">
+<line x1="20" y1="300" x2="620" y2="300" class="l"/>
+<text x="30" y="26">Phycomyces</text><text x="30" y="42" class="m">The stalk focuses light on its far wall</text>
+<path d="M120 300 V150 q0 -30 24 -60" class="l"/><circle cx="152" cy="80" r="16" class="i"/>
+<path d="M20 170 H110 M20 196 H110" class="ao"/><path d="M110 170 Q124 183 134 183 M110 196 Q124 183 134 183" class="ao"/><circle cx="133" cy="183" r="4" class="a"/>
+<text x="140" y="214" class="m">Faster growth on</text><text x="140" y="230" class="m">the brighter side</text>
+<text x="350" y="26">Pilobolus</text><text x="350" y="42" class="m">Aims, then fires its spore cap</text>
+<path d="M470 300 V220" class="l"/><path d="M470 220 q-34 -20 -26 -66 q10 -36 34 -38 q22 4 26 38 q6 44 -34 66Z" class="so"/><path d="M462 116 q16 -18 34 0 q-16 10 -34 0Z" class="i"/>
+<circle cx="476" cy="210" r="5" class="a"/><text x="490" y="226" class="m">Light-sensitive base</text>
+<path d="M600 60 L486 196" class="ao" stroke-dasharray="5 4"/><text x="560" y="54">Sun</text>
+<path d="M494 98 l40 -40" class="l" stroke-dasharray="3 4"/><path d="M528 56 l8 2 l-2 8" class="l"/><text x="540" y="90" class="m">Launch: up to 2 m</text>
+</svg>
+<figcaption><b>Plate 5. Fungi with lenses.</b> <i>Phycomyces</i> grows toward light because its curved stalk focuses light onto the far side. <i>Pilobolus</i> uses a lens-shaped bulb to point its spore cap at the sun before firing it clear of the dung on which it grows.</figcaption>
+</figure>
+
+<p>Neither fungus has anything we would call an eye. Neither has a nerve, or a brain, or more than a single cell doing the sensing. And yet each one reaches the second rung of the ladder from Chapter 1. Each one finds the direction of the light, by building a lens.</p>
+<p>They do it for the same reason animals did. A lens gathers more light and concentrates it onto a detector. Lenses are not hard to invent. They are almost an accident of being round and clear and a little denser than what is around you.</p>
+<p>The hard part, which animals would solve and fungi would not, is putting a lot of detectors behind one lens and making sense of the pattern.</p>
+</section>
+
+<section class="wrap ch" id="c6">
+<div class="k">Chapter 6</div>
+<h2>Seeing with the skin</h2>
+<div class="listen"><span>Listen to this chapter</span><audio controls preload="none" src="audio/06.mp3" aria-label="Listen to this chapter, read aloud"></audio></div>
+<p>Animals have opsins scattered all over, in places that have nothing to do with eyes. Finding out how common they are has been one of the quieter surprises of modern biology. Eyes, it turns out, are just the fancy end of something much more ordinary. Animal tissue, almost everywhere, can feel light a little.</p>
+<p>Start with sponges. They are the simplest animals. They have no nerves, no muscles and no eyes. They have no opsins at all. And yet sponge larvae swim toward light or away from it. They steer with a ring of pigmented cells at one end of the body, cells with long hairs called cilia. When light hits the ring, the cilia on that side stiffen and the larva turns.</p>
+<p>The sensor seems to be a cryptochrome, the flavin protein we met in plants and fungi. So animals may have been sensing light before they even had the protein that would later run almost all of animal vision.</p>
+<p>Now consider the sea urchin. It is a spiny ball with no head, no brain and no obvious eyes. In 2011 scientists found that urchins are covered in light-sensitive cells. The cells are clustered at the bases and tips of their hundreds of tube feet. The urchin’s own skeleton, a shell of calcite, shades each cluster from most directions.</p>
+<p>The result is a crude compound eye spread over the whole body. Each patch of sensors looks out through a gap between the spines. Together they give the urchin a rough idea of where dark shapes are. Some urchins will move toward a dark target, apparently thinking it is a crack to hide in.</p>
+<p>One zoologist has called the urchin a swimming eye. It is an eye that has never seen itself in a mirror, which may be just as well.</p>
+
+<h3>Light-sensitive skin</h3>
+<p>Octopuses and cuttlefish are famous for matching the colors and patterns around them. That is odd, because, as later chapters explain, their eyes seem to have only one type of photoreceptor. That should make them color-blind.</p>
+<p>Part of the answer may be in their skin. In 2015 scientists showed that the skin of the California two-spot octopus contains opsin and responds to light directly. Its color sacs, called chromatophores, expand when light falls on them, even when the skin has been cut off from the brain. The skin is not making pictures. But it is feeling light, and it may help with camouflage in ways nobody understands yet.</p>
+<p>Some butterflies have light sensors on their genitals. I am not making this up either. The Japanese yellow swallowtail carries photoreceptors near the tip of its abdomen. Males with these sensors switched off have trouble mating, apparently because the sensors help them confirm that everything is lined up correctly.</p>
+<p>Many fish, frogs and reptiles have light-sensitive cells in their skin that control their color changes. Birds, lizards and fish have light sensors deep inside the brain, behind a skull thin enough to let light through. These help them decide when to breed.</p>
+<p>The tuatara is a reptile from New Zealand. It has a “third eye” on top of its head. It is a small light-sensitive organ with a simple lens and retina, and in adults it is covered over with skin.</p>
+<p>Humans are not left out. Melanopsin is an opsin found in a small group of cells in the retina. It does not help make pictures at all. It reports how bright things are to the brain’s master clock. Opsins have also been found in human skin cells. What, if anything, they are doing there is still being argued about.</p>
+
+<h3>The compass in the eye</h3>
+<p>The strangest light sensor in animals may not be detecting light at all, at least not in the usual way.</p>
+<p>Migrating birds find their way using the Earth’s magnetic field. A leading explanation for how they sense it involves cryptochrome in the retina. When cryptochrome absorbs blue light, it makes a pair of molecules with unpaired electrons. In principle, those electrons behave differently depending on the direction of a weak magnetic field.</p>
+<p>In 2021 scientists reported that cryptochrome 4 from the European robin is magnetically sensitive in just this way, at least in a laboratory. If the idea holds up, birds may see the magnetic field as a pattern of light and shade laid over their ordinary vision.</p>
+<p>This is still being investigated. But think of it. A protein inherited from the DNA-repair crews of ancient bacteria may now let a robin see north.</p>
+
+<figure class="wide">
+<svg viewBox="0 0 810 360" role="img" aria-label="A simplified tree of life showing which groups sense light and with which kinds of sensor">
+<path d="M380 340 V300" class="l"/>
+<path d="M380 300 C380 270 120 270 110 200 M380 300 C380 270 250 260 250 200 M380 300 C380 250 400 240 420 150" class="l"/>
+<path d="M420 150 C420 120 330 110 320 60 M420 150 C430 120 470 110 480 60 M420 150 C430 110 600 110 620 60 M420 150 C440 100 700 110 720 60" class="l"/>
+<g><circle cx="110" cy="200" r="5" class="a"/><text x="60" y="186">Bacteria</text><text x="40" y="222" class="m">Rhodopsins, LOV, BLUF,</text><text x="40" y="238" class="m">phytochromes; lens cells</text>
+<circle cx="250" cy="200" r="5" class="a"/><text x="222" y="186">Archaea</text><text x="200" y="222" class="m">Sensory rhodopsins</text>
+<circle cx="320" cy="60" r="5" class="a"/><text x="282" y="46">Algae</text><text x="246" y="84" class="m">Eyespots, channelrhodopsin</text>
+<circle cx="480" cy="60" r="5" class="a"/><text x="456" y="46">Plants</text><text x="420" y="84" class="m">13 or more sensors</text>
+<circle cx="620" cy="60" r="5" class="a"/><text x="600" y="46">Fungi</text><text x="566" y="84" class="m">LOV, opsins, lenses</text>
+<circle cx="720" cy="60" r="5" class="a"/><text x="690" y="46">Animals</text><text x="660" y="100" class="m">Opsins, cryptochrome;</text><text x="660" y="116" class="m">eyes, about 40 times</text>
+<text x="396" y="170">Eukaryotes</text><text x="330" y="356" class="m">Common ancestor, ~4 billion years ago</text></g>
+</svg>
+<figcaption><b>Plate 6. Light sensing across the tree of life.</b> Every major branch of life senses light, each with its own selection from a shared toolkit of light-catching proteins. Eyes, organs that form images, appear only among animals and in the single-celled warnowiids. Branch lengths are not to scale, and the placement of some branches is still debated.</figcaption>
+</figure>
+<p>This tour of seeing without eyes makes the point that frames the rest of the book. Sensing light is universal. It is ancient. It comes in a staggering number of varieties.</p>
+<p>What is unusual, and recent, is the eye. An eye is an organ that gathers light from many directions at once, focuses it, and hands the pattern to a nervous system that can make sense of it. That invention came with the animals. And when it came, it changed everything.</p>
+</section>
+
+<section class="part" id="part3"><div class="in">
+<div class="k">Part three</div>
+<h2>The animal experiment</h2>
+<p>About 540 million years ago, animals began to see. Within a few tens of millions of years the seas were full of eyes. Nothing that lived in them could ever hide in quite the same way again.</p>
+<svg viewBox="0 0 520 200" aria-hidden="true"><g fill="none" stroke="#7cc6df" stroke-width="1.3"><path d="M60 150 q60 -70 140 -10 q-30 30 -70 30 q-50 0 -70 -20Z"/><path d="M90 140 q10 -14 22 0 M120 132 q10 -14 22 0 M150 136 q10 -14 22 0"/><circle cx="182" cy="140" r="6" fill="#ff5a36" stroke="none"/><path d="M300 120 c40 -40 110 -40 150 0 c-40 40 -110 40 -150 0Z"/><circle cx="375" cy="120" r="22"/><circle cx="375" cy="120" r="9" fill="#ff5a36" stroke="none"/></g></svg>
+</div></section>
+
+<section class="wrap ch" id="c7">
+<div class="k">Chapter 7</div>
+<h2>The explosion</h2>
+<div class="listen"><span>Listen to this chapter</span><audio controls preload="none" src="audio/07.mp3" aria-label="Listen to this chapter, read aloud"></audio></div>
+<p>Charles Darwin knew the eye was a problem for his theory, and he did not duck it. In <i>On the Origin of Species</i> he wrote a sentence that creationists have been quoting ever since. They usually stop before the end of it. Here it is:</p>
+<blockquote>To suppose that the eye, with all its inimitable contrivances for adjusting the focus to different distances, for admitting different amounts of light, and for the correction of spherical and chromatic aberration, could have been formed by natural selection, seems, I freely confess, absurd in the highest possible degree.</blockquote>
+<p>Then, in the very next lines, he explained why the absurdity was only apparent. Suppose you could show many steps, he said, from a simple and imperfect eye to a complex and perfect one, with each step useful to whoever owned it. Then the difficulty, though it might be too much for the imagination, need not be considered real.</p>
+<p>His point was that nobody has to imagine a perfect eye popping into being all at once. All you need is a series of small improvements, each of which helps a little. And the living world, he pointed out, was full of eyes at every step of the series. It still is.</p>
+
+<h3>The simplest eye</h3>
+<p>What is the least you need to make an eye? Biologists have an answer. Two cells.</p>
+<p>One cell is a photoreceptor, a nerve cell with opsin in it. The other is a pigment cell, sitting next to it and shading it from one side. Together they make a direction finder. Light from the open side sets off the photoreceptor. Light from the other side does not.</p>
+<p>Zoologists call this Darwin’s prototype eye, and it is not imaginary. The larvae of a sea worm called <i>Platynereis dumerilii</i> have exactly such eyes. In 2008 scientists showed that the photoreceptor in each of these two-cell eyes is wired straight to hair-covered cells on the same side of the body. When light hits, the hairs on that side change their beat, and the larva turns toward the light.</p>
+<p>There is no brain involved. The eye is hooked directly to the motor. It is the alga’s eyespot all over again, built from two cells instead of one.</p>
+<p>From there the road is not hard to imagine. In 1994 two Swedish biologists, Dan-Eric Nilsson and Susanne Pelger, put numbers on it. They started with a flat patch of light-sensitive cells with pigment behind them. Then they asked a question. How many small steps, each one improving the patch’s ability to see detail by just 1 percent, would it take to get to the camera eye of a fish?</p>
+<p>Deepening the patch into a cup helps, because the walls of a cup shade the cells and give each one a different view. Narrowing the mouth of the cup helps more. Now it is a pinhole. Fill the cup with a jelly that gets gradually denser toward the middle, and the jelly becomes a lens.</p>
+<p>Their answer was 1,829 steps. Using cautious guesses about how much animals vary and how hard nature selects, they calculated that this would take about 364,000 generations. For small sea animals that breed once a year, that is well under half a million years. On the geological clock, that is the blink of an eye. I could not resist that.</p>
+
+<figure class="wide">
+<svg viewBox="0 0 760 250" role="img" aria-label="Six stages in the evolution of a camera eye from a flat patch of light-sensitive cells">
+<g transform="translate(20 40)">
+<path d="M10 90 H100" class="l"/><path d="M14 84 H96" class="ao" stroke-width="5"/><text x="10" y="140">1. Flat patch</text><text x="10" y="156" class="m">Light or dark</text></g>
+<g transform="translate(140 40)"><path d="M10 50 Q55 120 100 50" class="l"/><path d="M18 60 Q55 116 92 60" class="ao" stroke-width="5"/><text x="10" y="140">2. Shallow cup</text><text x="10" y="156" class="m">Rough direction</text></g>
+<g transform="translate(260 40)"><path d="M20 20 Q-10 120 55 120 Q120 120 90 20" class="l"/><path d="M26 40 Q4 112 55 112 Q106 112 84 40" class="ao" stroke-width="5"/><text x="10" y="140">3. Deep cup</text><text x="10" y="156" class="m">Better direction</text></g>
+<g transform="translate(380 40)"><path d="M40 14 Q-20 60 20 110 Q55 140 90 110 Q130 60 70 14" class="l"/><path d="M30 46 Q2 80 26 104 Q55 128 84 104 Q108 80 80 46" class="ao" stroke-width="5"/><text x="10" y="150">4. Pinhole</text><text x="10" y="166" class="m">A dim image</text></g>
+<g transform="translate(500 40)"><path d="M40 14 Q-20 60 20 110 Q55 140 90 110 Q130 60 70 14" class="l"/><path d="M30 46 Q2 80 26 104 Q55 128 84 104 Q108 80 80 46" class="ao" stroke-width="5"/><path d="M40 14 Q55 40 70 14" class="s" opacity=".3"/><ellipse cx="55" cy="72" rx="44" ry="44" class="s" opacity=".12"/><text x="10" y="150">5. Gel fills cup</text><text x="10" y="166" class="m">Protection</text></g>
+<g transform="translate(620 40)"><path d="M40 14 Q-20 60 20 110 Q55 140 90 110 Q130 60 70 14" class="l"/><path d="M30 46 Q2 80 26 104 Q55 128 84 104 Q108 80 80 46" class="ao" stroke-width="5"/><circle cx="55" cy="30" r="17" class="s" opacity=".55"/><text x="10" y="150">6. Lens</text><text x="10" y="166" class="m">A sharp image</text></g>
+<path d="M20 230 H740" class="t"/><text x="20" y="224" class="m">1,829 steps of 1% improvement, about 364,000 generations, by Nilsson and Pelger's estimate</text>
+</svg>
+<figcaption><b>Plate 7. From patch to camera.</b> Each stage is a working eye, better than the one before, and each exists in some living animal today: flatworms have cups, the nautilus has a pinhole, and fish, squid and humans have lenses. Pigment is shown in red.</figcaption>
+</figure>
+
+<h3>Light switched on</h3>
+<p>The fossils agree that it was fast. For most of Earth’s history, life was microscopic, or soft and simple. Then, a little over 540 million years ago, came the Cambrian explosion. It lasted perhaps 20 to 30 million years, and in it most of the major animal body plans show up in the fossil record.</p>
+<p>Among the earliest well-preserved fossils from that time are trilobites with compound eyes. One from Estonia, about 530 million years old, has an eye made of about 100 facets. Insects and crabs still use designs descended from it. Within a few million years, eyes were common, and they were good.</p>
+<p>A zoologist named Andrew Parker has argued that this was no coincidence. He thinks eyes caused the Cambrian explosion. His idea is called the “light switch” hypothesis. The first predators that could see their prey started an arms race. The prey answered with armor and spines and camouflage and burrowing and speed. The predators answered with better eyes and better weapons. In this view, seeing did not just happen during the explosion. Seeing lit the fuse.</p>
+<p>Most paleontologists think other things mattered too, such as rising oxygen levels and the evolution of the genes that make complicated bodies possible. But almost everybody agrees on this much. Vision made the world dangerous in a new way. And much of what animals look like today is a response to being looked at.</p>
+
+<h3>One master gene?</h3>
+<p>Eyes evolved early, and they evolved over and over again. In 1977 two zoologists counted the different ways animal eyes are built. They concluded that eyes had evolved independently somewhere between 40 and 65 times. People still quote that number, though it depends on what you count as independent.</p>
+<p>Then, in the 1990s, came a surprise. A gene called <i>Pax6</i> turned out to be needed for building eyes in animals as different as flies, mice and people. In fruit flies the gene is called <i>eyeless</i>, because flies without it have no eyes. Geneticists name genes after what goes wrong when they are missing. It is a gloomy way to name things, but there it is.</p>
+<p>In 1995 a Swiss biologist named Walter Gehring and his colleagues switched the gene on in odd places in fruit flies. The flies grew extra eyes on their legs, their wings and their antennae. Then the scientists did the same thing with the mouse version of the gene. The mouse gene built fly eyes, compound and complete, on fly legs. Imagine that.</p>
+<p>Gehring argued that <i>Pax6</i> was a master switch for eyes, so all animal eyes might descend from one ancestral prototype. Others argued that eyes had still evolved separately, but kept borrowing the same ancient set of genes. Today most experts sit somewhere in between.</p>
+<p>The building blocks of eyes are shared and very old. That means the opsins, the pigment cells, and the genes that say where light-sensitive tissue should go. The organs built from those blocks, the lens and the cornea and the arrangement of the retina, were invented again and again. Evolution keeps one toolbox. It builds new machines out of it.</p>
+
+<h3>Twenty-four eyes, no brain</h3>
+<p>The box jellyfish shows how far that toolbox can go without a brain. Box jellyfish are among the most venomous animals in the sea. Unlike most jellyfish, they swim actively and steer around obstacles.</p>
+<p>They have 24 eyes. The eyes are arranged in four clusters called rhopalia, which hang from the sides of the bell on short stalks. Each cluster has six eyes of four different kinds: two pit eyes, two slit eyes and two lens eyes, an upper one and a lower one. The lens eyes have real lenses and real retinas.</p>
+<p>Each cluster has a heavy crystal at its tip, like a fishing weight. However the jellyfish tilts, the clusters hang the same way, and the upper lens eye always points up.</p>
+<p>In 2011 scientists studying a Caribbean box jellyfish called <i>Tripedalia cystophora</i>, which lives among mangrove roots, worked out why. The upper lens eyes look up through the surface of the water and see the mangrove trees overhead. The jellyfish uses that view to stay close to the mangroves, where the little crustaceans it eats gather. That keeps it from drifting out into open water, where it would starve.</p>
+<p>It does all of this with a ring of nerves instead of a brain. So an eye that makes pictures does not need a big brain behind it. It only needs a job for which pictures are useful.</p>
+
+<figure>
+<svg viewBox="0 0 640 300" role="img" aria-label="A box jellyfish and one of its four sensory clusters containing six eyes of four types">
+<path d="M60 110 Q60 40 140 40 Q220 40 220 110 L220 150 L60 150Z" class="so"/><path d="M70 150 q-6 60 4 120 M110 150 q4 70 -4 130 M170 150 q-6 60 4 120 M210 150 q4 70 -4 130" class="l"/>
+<circle cx="80" cy="138" r="5" class="a"/><circle cx="200" cy="138" r="5" class="a"/><circle cx="140" cy="140" r="5" class="a"/>
+<path d="M205 138 L330 90" class="t" stroke-dasharray="3 3"/><text x="40" y="24">Box jellyfish: four sensory clusters</text>
+<rect x="330" y="40" width="270" height="230" rx="110" class="t"/><circle cx="465" cy="240" r="16" class="i"/><text x="490" y="262" class="m">Weighted crystal</text>
+<circle cx="465" cy="90" r="22" class="so"/><circle cx="465" cy="84" r="9" class="s" opacity=".5"/><text x="500" y="86">Upper lens eye</text><text x="500" y="102" class="m">Looks up at the canopy</text>
+<circle cx="465" cy="175" r="30" class="so"/><circle cx="465" cy="182" r="12" class="s" opacity=".5"/><text x="510" y="178">Lower lens eye</text>
+<path d="M392 126 q8 10 16 0" class="ao"/><path d="M522 126 q8 10 16 0" class="ao"/><text x="340" y="146" class="m">Pit eyes</text>
+<path d="M392 214 h18" class="ao"/><path d="M520 214 h18" class="ao"/><text x="340" y="206" class="m">Slit eyes</text>
+</svg>
+<figcaption><b>Plate 8. A jellyfish with 24 eyes.</b> Each of a box jellyfish's four rhopalia holds six eyes of four kinds. A weighted crystal keeps the upper lens eye pointing skyward, where it watches the mangrove canopy through the surface of the water.</figcaption>
+</figure>
+</section>
+
+<section class="wrap ch" id="c8">
+<div class="k">Chapter 8</div>
+<h2>Ten ways to build an eye</h2>
+<div class="listen"><span>Listen to this chapter</span><audio controls preload="none" src="audio/08.mp3" aria-label="Listen to this chapter, read aloud"></audio></div>
+<p>There are only so many ways to make a picture out of light. Physics limits the choices. You can let light through a small hole. You can bend it with a lens. You can bounce it off a curved mirror. And you can do any of these once, in a single chamber, or hundreds of times, in an array of little units.</p>
+<p>The zoologists Michael Land and Dan-Eric Nilsson wrote <i>Animal Eyes</i>, which is the standard book on the subject. They count roughly ten basic optical designs in the animal kingdom. Nearly every one has evolved more than once. Several are found nowhere but in the sea.</p>
+
+<figure class="wide">
+<svg viewBox="0 0 760 420" role="img" aria-label="Five main optical designs for eyes: pinhole, camera with lens, mirror, apposition compound eye and superposition compound eye, with example animals">
+<g transform="translate(10 20)"><text x="0" y="12">Pinhole</text><text x="0" y="28" class="m">Nautilus</text>
+<path d="M150 40 Q60 30 60 100 Q60 170 150 160" class="l"/><path d="M146 52 Q74 46 74 100 Q74 154 146 148" class="ao" stroke-width="4"/><path d="M150 40 V92 M150 108 V160" class="l"/><path d="M220 60 L150 100 L80 140 M220 140 L150 100 L80 60" class="t"/><text x="160" y="190" class="m">Dim, never sharp</text></g>
+<g transform="translate(260 20)"><text x="0" y="12">Camera with lens</text><text x="0" y="28" class="m">Fish, squid, humans, spiders</text>
+<circle cx="100" cy="100" r="62" class="l"/><path d="M60 52 A62 62 0 0 0 60 148" class="ao" stroke-width="4" transform="translate(-4 0)"/><circle cx="160" cy="100" r="18" class="s" opacity=".45"/><path d="M230 70 L160 100 L46 120 M230 130 L160 100 L46 80" class="t"/><text x="100" y="190" class="m">Sharp and bright</text></g>
+<g transform="translate(520 20)"><text x="0" y="12">Concave mirror</text><text x="0" y="28" class="m">Scallop, ostracod, spookfish</text>
+<path d="M60 40 Q20 100 60 160" class="i" stroke="var(--ink)" stroke-width="4" fill="none"/><path d="M90 70 Q110 100 90 130" class="ao" stroke-width="4"/><path d="M220 80 L46 96 L100 100 M220 120 L46 104 L100 100" class="t"/><text x="80" y="190" class="m">Reflected onto retina</text></g>
+<g transform="translate(60 230)"><text x="0" y="12">Apposition compound eye</text><text x="0" y="28" class="m">Bees, flies, dragonflies, crabs</text>
+<path d="M30 160 A140 140 0 0 1 250 160" class="l"/><g class="t"><path d="M60 116 L110 162 M90 92 L128 150 M124 76 L144 146 M160 74 L156 146 M194 86 L170 148 M222 108 L182 156"/></g><g class="so"><circle cx="58" cy="114" r="6"/><circle cx="88" cy="90" r="6"/><circle cx="123" cy="74" r="6"/><circle cx="160" cy="72" r="6"/><circle cx="195" cy="84" r="6"/><circle cx="224" cy="106" r="6"/></g><text x="40" y="186" class="m">Each unit sees one pixel</text></g>
+<g transform="translate(410 230)"><text x="0" y="12">Superposition compound eye</text><text x="0" y="28" class="m">Moths, krill, lobsters</text>
+<path d="M30 160 A140 140 0 0 1 250 160" class="l"/><path d="M60 160 A110 110 0 0 1 220 160" class="ao" stroke-width="4"/><g class="so"><circle cx="58" cy="114" r="6"/><circle cx="88" cy="90" r="6"/><circle cx="123" cy="74" r="6"/><circle cx="160" cy="72" r="6"/><circle cx="195" cy="84" r="6"/><circle cx="224" cy="106" r="6"/></g><path d="M88 90 L140 130 M123 74 L140 130 M160 72 L140 130" class="t"/><text x="40" y="186" class="m">Many units pool light at one point</text></g>
+</svg>
+<figcaption><b>Plate 9. Five main ways to make an image.</b> Each design has evolved more than once. The retina is shown in red, lenses in blue. Land and Nilsson's fuller classification subdivides these into about ten.</figcaption>
+</figure>
+
+<h3>The pinhole</h3>
+<p>The nautilus is a shelled relative of the octopus. Its family goes back about 500 million years. It has the simplest eye that makes a picture: a pinhole camera.</p>
+<p>Its eye is a hollow cup about a centimeter across. It is open to the sea through a small hole, and a retina lines the back. There is no lens. Seawater sloshes in and out.</p>
+<p>The design has a cruel trade-off built in. A small hole makes a sharp picture but lets in very little light. A big hole makes a bright picture but a blurry one. The nautilus can widen and narrow its pupil, but it can never get out of the trade-off, and it sees poorly. Why it never evolved a lens is a puzzle. Its relatives, the octopus and the squid, did. Families are like that.</p>
+
+<h3>The camera</h3>
+<p>A lens solves the pinhole’s problem. It gathers light through a wide opening and bends it to a sharp focus. Camera eyes with lenses have evolved separately in animals with backbones, in octopuses and squid, in some snails, in some sea worms, in spiders and in box jellyfish.</p>
+<p>Making a good lens is harder than it looks. A plain ball of clear material blurs things badly. Light passing near its edge gets bent more than light passing through its middle. This is called spherical aberration.</p>
+<p>In the nineteenth century the physicist James Clerk Maxwell showed that the cure is a lens that gets smoothly denser toward its core. Fish had figured this out long before Maxwell. Their round lenses have exactly that kind of gradient. So do the lenses of the octopus and the squid. Separate families of animals solved the same problem in mathematically the same way, without ever taking a math class.</p>
+
+<h3>The mirror</h3>
+<aside class="dyk" aria-label="Did you know?"><div class="q"><svg viewBox="0 0 22 14" aria-hidden="true"><path d="M1 7Q11-3 21 7Q11 17 1 7Z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="11" cy="7" r="3" fill="currentColor"/></svg>Did you know?</div><p>Guanine, the crystal in the scallop’s mirror, is the same stuff that makes fish scales silvery. A sardine flashing in the sun and a scallop seeing a starfish are using the same trick.</p></aside>
+<p>Mirrors are the rarest solution, and the most surprising. The scallop is a shellfish with no head. It has up to 200 eyes, each a millimeter or so across, lined up along the edge of its mantle like a string of blue beads.</p>
+<p>At the back of each eye is a curved mirror. The mirror is a mosaic of tiny square crystals of guanine, which you may know better as one of the letters of DNA. Light comes into the eye, goes through the retina, bounces off the mirror and is focused back onto the retina from behind.</p>
+<p>In 2017 scientists showed that the crystals are tiled into a nearly perfect square grid. Each crystal is shaped just right to make the mirror reflect blue-green light, which is the color of the scallop’s watery world. The scallop even has two retinas in each eye, one for looking ahead and one for the edges of its view.</p>
+<p>What does a scallop do with 200 eyes? People still argue about it. It can see a predator coming and close its shell. Some scallops use their eyes to decide where to settle down. It has no brain worth mentioning. The best way to think of its eyes may be as a burglar alarm, strung all the way around the edge, each eye watching its own slice of water.</p>
+
+<figure>
+<svg viewBox="0 0 660 260" role="img" aria-label="A scallop with a row of eyes along its mantle edge, and a cross-section of one eye showing its mirror and two retinas">
+<path d="M40 200 Q150 30 270 200" class="l"/><path d="M60 196 L150 60 M100 198 L150 60 M150 200 V60 M200 198 L150 60 M240 196 L150 60" class="t"/>
+<path d="M44 204 Q155 224 266 204" class="l"/>
+<g class="s"><circle cx="60" cy="208" r="4"/><circle cx="84" cy="212" r="4"/><circle cx="108" cy="215" r="4"/><circle cx="132" cy="217" r="4"/><circle cx="156" cy="217" r="4"/><circle cx="180" cy="216" r="4"/><circle cx="204" cy="214" r="4"/><circle cx="228" cy="211" r="4"/><circle cx="252" cy="207" r="4"/></g>
+<text x="40" y="246" class="m">Up to 200 eyes around the edge</text>
+<circle cx="470" cy="130" r="90" class="l"/><circle cx="470" cy="70" r="26" class="so"/><path d="M398 180 Q470 236 542 180" class="i" stroke="var(--ink)" stroke-width="6" fill="none"/><path d="M412 150 Q470 186 528 150" class="ao" stroke-width="4"/><path d="M410 120 Q470 146 530 120" class="ao" stroke-width="3" opacity=".6"/>
+<path d="M440 10 L452 196 L470 142 M500 10 L488 196 L470 142" class="t"/>
+<text x="566" y="210">Mirror</text><text x="566" y="226" class="m">Guanine tiles</text><text x="560" y="150">Two retinas</text><text x="510" y="62">Lens</text>
+</svg>
+<figcaption><b>Plate 10. The scallop's mirror eyes.</b> Light passes through two retinas, reflects off a mirror of square guanine crystals, and is focused back onto the retinas. The lens is too weak to focus on its own; the mirror does most of the work.</figcaption>
+</figure>
+
+<p>Mirror eyes have also evolved in a deep-sea crustacean called <i>Gigantocypris</i>. It is the size of a pea and has two enormous reflective eyes that look like car headlights. And, uniquely among animals with backbones, they have evolved in a deep-sea fish called the brownsnout spookfish. You will meet it in Chapter 11.</p>
+
+<h3>Eyes made of rock</h3>
+<p>Some eyes use minerals instead of living tissue for their optics. Trilobites made the lenses of their compound eyes out of calcite, the mineral in chalk and limestone.</p>
+<p>Calcite has an awkward habit. It splits light into two images, unless the light travels along one particular direction through the crystal. Trilobites lined up each lens crystal along that direction, so each one gave a single clean image.</p>
+<p>Some went further. <i>Dalmanitina</i> lived about 450 million years ago. According to a classic study from 1975, its lenses were doublets, made of two layers, and the boundary between the layers was shaped so as to correct spherical aberration. The physicists who worked this out noticed that the curve matched designs worked out by Descartes and the Dutch physicist Christiaan Huygens in the seventeenth century. The trilobites had beaten them by more than 400 million years.</p>
+<p>Living animals do something similar. Chitons are flattened mollusks that cling to rocks between the tides. They have hundreds of tiny eyes set into the plates of their shells, each with a lens made of aragonite, another form of calcium carbonate. The lenses make crude pictures, enough to see the shadow of a predator coming. They are part of the armor itself. The animal looks out through its own shell.</p>
+</section>
+
+<section class="wrap ch" id="c9">
+<div class="k">Chapter 9</div>
+<h2>A thousand facets</h2>
+<div class="listen"><span>Listen to this chapter</span><audio controls preload="none" src="audio/09.mp3" aria-label="Listen to this chapter, read aloud"></audio></div>
+<p>The most common eye on Earth is not the camera eye. It is the compound eye of insects and crustaceans. There are something like ten quintillion insects alive at any moment, so by headcount it is not even close.</p>
+<p>A compound eye is an array of small units called ommatidia. Each unit has its own lens and its own little cluster of photoreceptors. Each one points in a slightly different direction, so each one catches, more or less, one pixel of the scene. The animal sees a mosaic. A fly lives in a stained-glass window.</p>
+
+<figure>
+<svg viewBox="0 0 640 322" role="img" aria-label="Cross-section of a single ommatidium, the unit of a compound eye, and a fly's compound eye made of many such units">
+<path d="M40 260 A170 170 0 0 1 280 260" class="l"/>
+<g class="t"><path d="M78 200 L120 240 M100 170 L140 226 M130 150 L150 220 M160 140 L160 220 M190 150 L170 220 M220 170 L180 226 M242 200 L200 240"/></g>
+<g class="so"><circle cx="76" cy="198" r="8"/><circle cx="98" cy="168" r="8"/><circle cx="129" cy="148" r="8"/><circle cx="160" cy="138" r="8"/><circle cx="191" cy="148" r="8"/><circle cx="222" cy="168" r="8"/><circle cx="244" cy="198" r="8"/></g>
+<text x="40" y="290" class="m">A fly's eye: one pixel per unit</text>
+<g transform="translate(380 20)">
+<path d="M40 20 Q80 4 120 20" class="so" stroke-width="3"/><text x="140" y="24">Lens</text>
+<path d="M50 30 L80 80 L110 30Z" class="s" opacity=".35"/><text x="140" y="60">Crystalline cone</text>
+<rect x="66" y="80" width="28" height="170" class="t"/><rect x="58" y="80" width="8" height="170" class="a" opacity=".7"/><rect x="94" y="80" width="8" height="170" class="a" opacity=".7"/>
+<path d="M80 84 V246" class="ao" stroke-width="4"/><text x="140" y="150">Rhabdom</text><text x="140" y="166" class="m">Light-sensitive stack</text><text x="140" y="190" class="m">Pigment cells shield</text><text x="140" y="206" class="m">each unit from its</text><text x="140" y="222" class="m">neighbors</text>
+<path d="M80 250 V274" class="l"/><text x="20" y="290">One ommatidium</text></g>
+</svg>
+<figcaption><b>Plate 11. The compound eye.</b> Each ommatidium has a lens, a crystalline cone and a stack of light-sensitive membrane called a rhabdom, walled off by pigment cells. Together the units build a mosaic image, one tile each.</figcaption>
+</figure>
+
+<h3>The resolution problem</h3>
+<p>Compound eyes have one basic weakness. Each unit’s lens is tiny, and tiny lenses run into the wave nature of light. Light spreads out as it squeezes through a small opening, so a tiny lens cannot make a sharp picture.</p>
+<p>The only way to see more detail is to have more and bigger units, and that gets ridiculous fast. Physicists have calculated that a compound eye as sharp as a human eye would have to be about a meter across. So insects have mostly settled for blurry. A honeybee sees detail about 60 times less finely than a person does. A fruit fly sees worse than that.</p>
+<p>What compound eyes lose in sharpness they make up in speed and width. Each unit is short and simple, so the whole eye can react very quickly. Flies can see flicker several times faster than people can. That is part of why they are so hard to swat. To a fly, your hand coming at it is moving in slow motion. It has all the time in the world to leave.</p>
+<p>Dragonflies hunt other insects in midair. They have up to about 30,000 ommatidia per eye, wrapping nearly all the way around the head. A band of bigger, sharper units points up and forward, where prey is most likely to show up against the sky. Dragonflies catch most of the prey they chase. Lions would kill for a success rate like that, and do, with much less success.</p>
+<p>A second design, the superposition eye, solves the light problem for animals that work in the dark. Moths, krill and many deep-water crustaceans have compound eyes in which the units are not walled off from one another. Light coming in through many lenses gets bent or reflected so that it all meets on a single photoreceptor. Hundreds of lenses work together on one picture, and that makes the eye hundreds of times more sensitive.</p>
+<p>Lobsters and crayfish do it with mirrors. Their units are square boxes with shiny walls, which bounce the light to a common focus. The design is so elegant that X-ray telescopes have copied it. X-rays cannot be focused with ordinary lenses, but they can be bounced off surfaces at shallow angles. So astronomers looking at exploding stars are using a lobster’s eye. The lobster has not been told.</p>
+
+<h3>The mantis shrimp</h3>
+<p>No talk about compound eyes can skip the mantis shrimp. Mantis shrimp are brightly colored, bad-tempered crustaceans that live in burrows on coral reefs. Some kinds can punch faster than the eye can follow. The punch is fast enough to tear the water into collapsing bubbles that flash with heat and light, and to smash the shells of crabs.</p>
+<p>Their eyes are just as over the top. Each eye sits on a movable stalk and is divided by a central band into three zones, so each eye on its own can judge depth. The central band holds special rows of units with as many as 12 different color receptors, plus several more for ultraviolet light and polarized light. Humans have three color receptors. Birds have four.</p>
+
+<figure>
+<svg viewBox="0 0 640 260" role="img" aria-label="Bar chart comparing the number of color photoreceptor types in a dog, a human, a bird, a butterfly and a mantis shrimp">
+<g font-size="12">
+<text x="20" y="44">Dog</text><rect x="150" y="30" width="60" height="20" class="s"/><text x="218" y="45">2</text>
+<text x="20" y="84">Human</text><rect x="150" y="70" width="90" height="20" class="s"/><text x="248" y="85">3</text>
+<text x="20" y="124">Most birds</text><rect x="150" y="110" width="120" height="20" class="s"/><text x="278" y="125">4</text>
+<text x="20" y="164">Some butterflies</text><rect x="150" y="150" width="180" height="20" class="s"/><text x="338" y="165">6 or more</text>
+<text x="20" y="204">Mantis shrimp</text><rect x="150" y="190" width="360" height="20" class="a"/><text x="518" y="205">12</text>
+</g>
+<text x="150" y="244" class="m">Number of color receptor types</text>
+</svg>
+<figcaption><b>Plate 12. Counting color receptors.</b> More receptor types do not automatically mean better color vision. Mantis shrimp turn out to be poor at telling similar colors apart, which suggests their brains use the receptors in an unusual way.</figcaption>
+</figure>
+
+<p>For years everybody assumed that mantis shrimp must see a world of colors beyond human imagining. The truth seems to be stranger.</p>
+<p>In 2014 scientists trained mantis shrimp to tell colors apart. The shrimp turned out to be worse than humans at telling similar colors from each other. The best current explanation is that the shrimp do not compare one receptor’s signal with another’s, the way we do. They read each receptor directly, and recognize a color by which receptor fires, a bit like a supermarket barcode scanner.</p>
+<p>That gives up subtlety for speed. It is a sensible trade for an animal that has to recognize a colorful mate or a colorful rival instantly on a busy reef. Better to know right away than to know beautifully.</p>
+<aside class="dyk" aria-label="Did you know?"><div class="q"><svg viewBox="0 0 22 14" aria-hidden="true"><path d="M1 7Q11-3 21 7Q11 17 1 7Z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="11" cy="7" r="3" fill="currentColor"/></svg>Did you know?</div><figure><svg viewBox="0 0 270 104" role="img" aria-label="Three kinds of light wave: unpolarized vibrating every which way, linearly polarized vibrating in one flat plane, and circularly polarized twisting like a corkscrew"><g fill="none" stroke-width="1.8" stroke-linecap="round">
+<g stroke="var(--mute)"><path d="M22 20 v24 M10 32 h24 M13 23 l18 18 M31 23 l-18 18"/></g>
+<path d="M90 32 q8 -16 16 0 t16 0 t16 0 t16 0" stroke="var(--sea)"/>
+<path d="M180 32 c6 -14 12 -14 16 0 c4 14 10 14 16 0 c6 -14 12 -14 16 0 c4 14 10 14 16 0" stroke="var(--acc)"/><path d="M183 40 c6 6 10 6 13 -8 M199 24 c6 -6 10 -6 13 8 M215 40 c6 6 10 6 13 -8" stroke="var(--acc)" opacity=".5"/></g>
+<text x="2" y="70" style="font:600 10px Instrument Sans,sans-serif;fill:var(--ink)">Ordinary</text><text x="2" y="84" style="font:10px Instrument Sans,sans-serif;fill:var(--mute)">every which way</text>
+<text x="88" y="70" style="font:600 10px Instrument Sans,sans-serif;fill:var(--ink)">Linear</text><text x="88" y="84" style="font:10px Instrument Sans,sans-serif;fill:var(--mute)">one flat plane</text>
+<text x="178" y="70" style="font:600 10px Instrument Sans,sans-serif;fill:var(--ink)">Circular</text><text x="178" y="84" style="font:10px Instrument Sans,sans-serif;fill:var(--mute)">a corkscrew</text>
+<text x="178" y="98" style="font:10px Instrument Sans,sans-serif;fill:var(--mute)">left or right</text></svg></figure><p>Light is a wave. In ordinary sunlight the waves wiggle every which way.</p><p>Bounce sunlight off water and much of it ends up wiggling in one flat plane. That is linearly polarized light, and polarized sunglasses block it, which is how they kill glare.</p><p>In circularly polarized light, the direction of the wiggle turns steadily as the wave travels, so it traces a corkscrew. The corkscrew can twist to the left or to the right. Many 3D movie glasses use this: each lens lets through only one twist.</p><p>A mantis shrimp has a built-in converter for it, a layer of photoreceptor that turns the corkscrew back into a flat wiggle its other cells can read. Some species flash corkscrew-light patterns on their bodies. To almost every other animal, the patterns are invisible.</p></aside>
+<p>Mantis shrimp are also the only animals known to see circularly polarized light. Some species use it to signal to each other, flashing patterns on their bodies that are invisible to almost every other creature. They have a private channel. Imagine that.</p>
+
+<h3>Spiders and the camera returns</h3>
+<p>Not every arthropod uses compound eyes. Spiders have camera eyes, usually eight of them. In jumping spiders the arrangement is remarkable.</p>
+<p>Their two big front eyes have long, tube-shaped bodies, with a lens at the front and a small retina at the back. The spider can move each retina, sweeping it across the picture like a cameraman panning. The retina is built in layers, each at a slightly different distance behind the lens.</p>
+<p>Different colors come into focus at different depths. So the spider can compare how blurry the picture is on different layers and work out how far away its prey is. This was discovered in 2012. It lets a jumping spider, an animal a few millimeters long, judge a leap precisely.</p>
+<p>Watching one turn its head to look at you is one of the more unsettling experiences in nature. That feeling is not an accident. It is looking at you.</p>
+</section>
+
+<section class="wrap ch" id="c10">
+<div class="k">Chapter 10</div>
+<h2>Our branch</h2>
+<div class="listen"><span>Listen to this chapter</span><audio controls preload="none" src="audio/10.mp3" aria-label="Listen to this chapter, read aloud"></audio></div>
+<p>The eye of an animal with a backbone, the one in your head and in the grouper’s, is a camera eye with one odd design choice. People who doubt evolution have held it up for generations as proof of poor engineering. The retina is installed backwards.</p>
+<p>The light-sensitive cells, the rods and cones, are at the back of the retina, facing away from the light. In front of them are layers of nerve cells and blood vessels. The fibers that carry signals to the brain run across the front of the retina. Then they bunch together and dive out through the back of the eye.</p>
+<aside class="dyk" aria-label="Did you know?"><div class="q"><svg viewBox="0 0 22 14" aria-hidden="true"><path d="M1 7Q11-3 21 7Q11 17 1 7Z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="11" cy="7" r="3" fill="currentColor"/></svg>Did you know?</div><p>Find your blind spot. Close your right eye and stare at the plus sign with your left. Move your face slowly toward the page or screen.</p><p style="font:600 22px Instrument Sans,sans-serif;display:flex;justify-content:space-between;padding:4px 6px"><span>●</span><span>+</span></p><p>At some point the dot vanishes, and your brain quietly paints the background over the hole.</p></aside>
+<p>Where they leave, there is no room for photoreceptors. That is the blind spot, a patch in each eye’s view where you see nothing at all. You do not notice it, because your brain fills in the gap and your other eye covers for it. You have two holes in your vision right now. Your brain has decided not to mention it.</p>
+<p>The octopus has no such problem. Its eye evolved separately and, remarkably, ended up with much the same overall design. But its photoreceptors face the light, and its nerve fibers leave from behind. It has no blind spot.</p>
+<p>When biologists want an example of evolution reaching nearly the same result from different starting points, they use the octopus eye and the human eye. When they want an example of history getting in the way of good design, they use the same two eyes, and point at the retina.</p>
+
+<figure class="wide">
+<svg viewBox="0 0 760 330" role="img" aria-label="Comparison of a vertebrate eye with an inverted retina and blind spot, and an octopus eye with an everted retina and no blind spot">
+<g transform="translate(10 10)"><text x="0" y="14">Vertebrate</text><text x="0" y="30" class="m">Photoreceptors face away from the light</text>
+<circle cx="170" cy="170" r="110" class="l"/><ellipse cx="76" cy="170" rx="14" ry="30" class="so"/>
+<path d="M236.8 90.3 A104 104 0 0 1 236.8 249.7" class="ao" stroke-width="6"/>
+<path d="M231.7 96.5 A96 96 0 0 1 231.7 243.5" class="so" stroke-width="1.6" stroke-dasharray="2 4"/>
+<path d="M262 170 L340 178" class="l" stroke-width="7"/><circle cx="272" cy="171" r="9" class="b"/><circle cx="272" cy="171" r="9" class="ao"/>
+<text x="250" y="214">Nerve exits through</text><text x="250" y="230" class="a">the retina: blind spot</text>
+<text x="70" y="306" class="m">Wiring (dotted) lies in front of the retina</text></g>
+<g transform="translate(390 10)"><text x="0" y="14">Octopus</text><text x="0" y="30" class="m">Photoreceptors face the light</text>
+<circle cx="170" cy="170" r="110" class="l"/><ellipse cx="76" cy="170" rx="14" ry="30" class="so"/>
+<path d="M234.3 93.4 A100 100 0 0 1 234.3 246.6" class="ao" stroke-width="6"/>
+<path d="M238 88 A107 107 0 0 1 238 252" class="so" stroke-width="1.6" stroke-dasharray="2 4"/>
+<path d="M270 130 L340 116 M278 170 L350 170 M270 210 L340 224" class="l" stroke-width="3"/>
+<text x="150" y="306" class="m">Wiring behind: no blind spot</text></g>
+</svg>
+<figcaption><b>Plate 13. Two camera eyes, built two ways.</b> The vertebrate retina (red) sits behind its own wiring, which must exit through it, creating a blind spot. The octopus retina is the right way round. Both evolved a lens, iris and cornea independently.</figcaption>
+</figure>
+
+<h3>Why backwards?</h3>
+<p>The backwards retina is a leftover from how our eyes grow, and probably from how they evolved. In the embryo, the retina grows as a pouch pushed out from the brain itself. Your eye is, quite literally, a piece of brain that has moved out to the surface of your head to have a look around.</p>
+<p>The photoreceptors start out in tissue that faced inward, into a fluid-filled space. When the pouch folds into a cup, they end up facing the back.</p>
+<p>The neuroscientist Trevor Lamb and his colleagues have suggested that our distant ancestors had light-sensitive patches in the brain, perhaps for keeping track of day and night. The eye, in this story, evolved by building those patches up into an organ, and it kept their orientation.</p>
+<p>Clues come from the hagfish, a jawless, eel-like scavenger whose eyes are simple, have no lenses and are buried under skin. More come from lampreys, whose larvae have similar simple eyes that turn into full camera eyes as they grow up. By the time lampreys split off from the rest of the backboned animals, around 500 million years ago, the camera eye was already essentially finished.</p>
+<p>So is a backwards retina really a handicap? Less than it sounds. The layers in front of the photoreceptors are thin and mostly clear. And research in 2007 showed that long cells called Müller glia, which stretch across the retina, act as living optical fibers. They pipe light through the tissue to the photoreceptors with very little scattering.</p>
+<p>Primates also have a fovea. It is a small pit in the middle of the retina where the layers in front are pushed aside, so light falls straight onto tightly packed cones. And the backwards setup puts the photoreceptors right up against the tissue that feeds them. That may help with their enormous appetite for energy, and with recycling the retinal molecule after every flip.</p>
+<p>Backboned eyes are, after all, among the sharpest in nature. Eagles can spot a rabbit from well over a kilometer away. Bad engineering, my foot.</p>
+
+<h3>The lost colors</h3>
+<p>Color vision tells a story about our own family. The earliest animals with backbones had, it seems, four types of cone. Each had an opsin tuned to a different band of the spectrum, from ultraviolet to red. They also had rods for dim light.</p>
+<p>Most fish, reptiles and birds still have all four. Birds add colored oil droplets inside their cones. The droplets act as filters and sharpen each cone’s tuning, which probably gives birds better color vision than ours.</p>
+<p>Mammals are the odd ones out. For much of the age of the dinosaurs, the early mammals were small, and many of them probably came out mostly at night. Color vision is not much use in the dark. Over that long stretch of night life, mammals lost two of their four kinds of cone.</p>
+<p>So most mammals today, including dogs, cats, horses and cows, have two kinds of cone. They see color, but their world is roughly blue and yellow. Reds and greens are hard for them to tell apart, much as they are for people with the most common kind of color blindness. Your dog is not ignoring the red ball. Your dog cannot find the red ball.</p>
+
+<figure>
+<svg viewBox="0 0 640 300" role="img" aria-label="Sensitivity curves of cone types in a bird with four, a dog with two and a human with three">
+<g transform="translate(40 20)"><text x="0" y="10">Bird: four cones</text><path d="M0 70 H540" class="t"/>
+<path d="M20 70 Q60 10 100 70" fill="#8a5cff" opacity=".55"/><path d="M110 70 Q160 10 210 70" fill="#2d6bff" opacity=".55"/><path d="M230 70 Q290 10 350 70" fill="#3fc35c" opacity=".55"/><path d="M340 70 Q410 10 480 70" fill="#e3261f" opacity=".55"/></g>
+<g transform="translate(40 115)"><text x="0" y="10">Dog: two cones</text><path d="M0 70 H540" class="t"/>
+<path d="M100 70 Q160 10 230 70" fill="#2d6bff" opacity=".55"/><path d="M260 70 Q340 10 440 70" fill="#d8c12c" opacity=".55"/></g>
+<g transform="translate(40 210)"><text x="0" y="10">Human: three cones</text><path d="M0 70 H540" class="t"/>
+<path d="M100 70 Q150 10 210 70" fill="#2d6bff" opacity=".55"/><path d="M240 70 Q310 10 390 70" fill="#3fc35c" opacity=".55"/><path d="M262 70 Q340 10 430 70" fill="#e3261f" opacity=".5"/><text x="380" y="30" class="m">Green and red cones overlap:</text><text x="380" y="44" class="m">a recent duplication</text></g>
+</svg>
+<figcaption><b>Plate 14. Cones gained and lost.</b> Birds keep the four cone types of early vertebrates. Most mammals lost two during a long nocturnal phase. Old World primates rebuilt a third when a gene on the X chromosome duplicated; its two copies remain close in tuning. Curves are schematic.</figcaption>
+</figure>
+
+<p>Our own branch of the family clawed one back. Around 30 to 40 million years ago, in the ancestors of Old World monkeys and apes, the gene for the longer-wavelength cone opsin got copied by accident. That gene sits on the X chromosome. The two copies drifted apart a little in their tuning. One became more sensitive to green and the other to red.</p>
+<p>That gave our ancestors a third cone, and with it the ability to tell red from green. A popular explanation is that this helped primates find ripe fruit, or tender reddish leaves, against a background of grown-up green ones. Another is that it helps read the blood showing under bare skin on a face, which tells you about health and feelings. Both may be true. A blush is news.</p>
+<p>The two genes are so alike, and sit so close together, that they easily get scrambled when chromosomes are shuffled in reproduction. That is why red-green color blindness is common. It is also why it mostly happens to men. A man has only one X chromosome, so if he inherits a faulty copy he has no backup. About one man in 12 of northern European descent is affected.</p>
+<p>In many New World monkeys things went another way. There is only one such gene, but it comes in several versions. Females have two X chromosomes, so they can inherit two different versions and see in three colors. All the males see in two.</p>
+<p>So within a single species of monkey, some individuals see a world that the others cannot. I suspect this is true of people, too, in other ways.</p>
+</section>
+
+<section class="part" id="part4"><div class="in">
+<div class="k">Part four</div>
+<h2>The ocean looks back</h2>
+<p>The sea is where eyes began, and it is still where they are strangest. In the deep there is almost no light at all. And yet the animals down there have some of the biggest, most sensitive and most peculiar eyes that ever evolved.</p>
+<svg viewBox="0 0 520 220" aria-hidden="true"><g fill="none" stroke="#7cc6df" stroke-width="1.3"><path d="M0 40 H520" opacity=".5"/><path d="M0 110 H520" opacity=".3" stroke-dasharray="2 6"/><path d="M0 180 H520" opacity=".2" stroke-dasharray="2 10"/><path d="M120 150 q60 -40 130 0 q-60 40 -130 0Z"/><circle cx="160" cy="150" r="12"/><circle cx="160" cy="150" r="5" fill="#ff5a36" stroke="none"/><path d="M250 150 l30 -16 v32Z"/><circle cx="400" cy="190" r="3" fill="#7cc6df" stroke="none"/><circle cx="430" cy="176" r="2" fill="#7cc6df" stroke="none"/><circle cx="370" cy="200" r="2" fill="#7cc6df" stroke="none"/></g></svg>
+</div></section>
+
+<section class="wrap ch" id="c11">
+<div class="k">Chapter 11</div>
+<h2>Into the blue</h2>
+<div class="listen"><span>Listen to this chapter</span><audio controls preload="none" src="audio/11.mp3" aria-label="Listen to this chapter, read aloud"></audio></div>
+<p>Go down from the surface of the open ocean and the light changes fast. Within ten meters the reds are gone. A diver who cuts himself bleeds green. By 100 meters the world is a deep, even blue, and only about 1 percent of the surface light is left.</p>
+<p>By 200 meters there is not enough light for photosynthesis. That is where the twilight zone begins. It is a band of ocean, reaching down to about 1,000 meters, where sunlight fades to a dim blue glow from above.</p>
+<p>Below that is the midnight zone, where sunlight never reaches at all. The midnight zone is most of the ocean, which makes it most of the space on this planet where anything can live. Most of the living room on Earth is pitch dark. Imagine that.</p>
+<p>That ought to be the end of seeing. But most animals in the deep sea have eyes, because the deep sea is not completely dark. It is lit by life. In one careful survey of the waters off Monterey Bay, California, from the surface down to 4,000 meters, about three-quarters of the animals that could be identified were able to make their own light. Other oceans have not been counted as carefully, but nobody expects them to be very different. There are the glowing lures of anglerfish. There are the sparks of tiny crustaceans bumped by a passing fish.</p>
+<aside class="dyk" aria-label="Did you know?"><div class="q"><svg viewBox="0 0 22 14" aria-hidden="true"><path d="M1 7Q11-3 21 7Q11 17 1 7Z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="11" cy="7" r="3" fill="currentColor"/></svg>Did you know?</div><p>The Hawaiian bobtail squid hides its shadow with borrowed light. It keeps glowing bacteria in a special organ on its underside and dims or brightens them to match the moonlight coming down from above. Seen from below, the squid simply disappears.</p></aside>
+<p>Almost all of this living light, called bioluminescence, is blue, around 470 to 490 nanometers, because blue travels farthest in seawater. The eyes of the deep are tuned to match.</p>
+<p>They have two problems, one in the twilight zone and another in the midnight zone below. How do you see a silhouette against a dim sky? And how do you see a point of light in total darkness?</p>
+
+<figure class="wide">
+<svg viewBox="0 0 760 420" role="img" aria-label="Ocean depth zones from the sunlit surface to the midnight zone, with animals and their eyes at the depths where they live">
+<defs><linearGradient id="dz" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b9ec0"/><stop offset=".25" stop-color="#0c5f80"/><stop offset=".55" stop-color="#062a3a"/><stop offset="1" stop-color="#010a10"/></linearGradient></defs>
+<rect x="0" y="0" width="760" height="420" fill="url(#dz)"/>
+<g font-family="Instrument Sans" font-size="12" fill="#e9f4f7">
+<text x="14" y="22" fill="#e9f4f7">0 m. Sunlit zone</text>
+<text x="14" y="102" fill="#e9f4f7">200 m. Twilight zone begins</text><line x1="0" y1="90" x2="760" y2="90" stroke="#bfe3ee" stroke-dasharray="3 6"/>
+<text x="14" y="252" fill="#e9f4f7">1,000 m. Midnight zone</text><line x1="0" y1="240" x2="760" y2="240" stroke="#bfe3ee" stroke-dasharray="3 6" opacity=".6"/>
+<text x="14" y="404" fill="#bfe3ee" opacity=".8">Down to 4,000 m and beyond</text></g>
+<g stroke="#e9f4f7" stroke-width="1.4" fill="none">
+<path d="M230 50 q40 -26 90 0 q-40 26 -90 0Z"/><path d="M320 50 l16 -12 v24Z"/><circle cx="250" cy="48" r="7"/><text x="352" y="54" fill="#e9f4f7" stroke="none" font-size="11">Swordfish: heated eyes</text>
+<path d="M470 150 q40 -18 80 0 q-40 18 -80 0Z"/><path d="M490 140 v-16 h14 v16" /><circle cx="497" cy="122" r="5" fill="#2bd96f" stroke="none"/><text x="560" y="154" fill="#e9f4f7" stroke="none" font-size="11">Barreleye: eyes look up</text>
+<path d="M140 180 q20 -30 40 0 v40 q-20 10 -40 0Z"/><circle cx="150" cy="186" r="9"/><circle cx="172" cy="196" r="4"/><text x="196" y="196" fill="#e9f4f7" stroke="none" font-size="11">Cock-eyed squid</text>
+<path d="M260 320 q50 -24 110 0 q-50 24 -110 0Z"/><circle cx="282" cy="318" r="6"/><circle cx="270" cy="326" r="3" fill="#ff3b2f" stroke="none"/><path d="M262 332 l-30 20" stroke="#ff3b2f" stroke-width="1" opacity=".7"/><text x="380" y="324" fill="#e9f4f7" stroke="none" font-size="11">Stoplight loosejaw: red searchlight</text>
+<path d="M560 290 q40 -50 100 -20 q30 30 0 50 q-50 20 -100 -30Z"/><circle cx="600" cy="290" r="16"/><circle cx="600" cy="290" r="7" fill="#e9f4f7" stroke="none"/><text x="560" y="350" fill="#e9f4f7" stroke="none" font-size="11">Giant squid: eyes 27 cm wide</text>
+</g>
+<g fill="#7cf3ff"><circle cx="420" cy="270" r="2"/><circle cx="440" cy="300" r="1.5"/><circle cx="700" cy="380" r="2"/><circle cx="100" cy="360" r="1.6"/><circle cx="520" cy="390" r="2"/><circle cx="200" cy="280" r="1.4"/></g>
+</svg>
+<figcaption><b>Plate 15. The vertical ocean.</b> Sunlight dwindles to a dim blue by 200 meters and vanishes near 1,000. Below that, the only light is made by animals, nearly all of it blue. Animals and depths are illustrative.</figcaption>
+</figure>
+
+<h3>The largest eyes on Earth</h3>
+<p>The giant squid, and its even heavier cousin the colossal squid, have eyes about 27 centimeters across. That is roughly the size of a soccer ball, and about three times as wide as any fish eye. They are the largest eyes known in any animal, living or extinct, except possibly for a few ichthyosaurs.</p>
+<p>For a long time their size was a puzzle. Optical calculations show that past a certain size, a bigger eye does not help much with spotting ordinary things in the deep. So why build one so big?</p>
+<p>In 2012 a team led by Dan-Eric Nilsson, the same man who modeled the evolution of the eye in 1994, came up with an answer. A giant eye is not much better at seeing small things. But it is much better at seeing large, dim, spread-out things.</p>
+<p>The squid’s main enemy is the sperm whale. A diving sperm whale disturbs countless glowing plankton on its way down, and it leaves a faint, glowing wake. A 27-centimeter eye, the team calculated, could see that glow from more than 120 meters away. That would give the squid time to get out of there.</p>
+<p>The eye is an early-warning radar for the only animal big enough to eat it. Everybody should have one of those.</p>
+
+<figure>
+<svg viewBox="0 0 640 258" role="img" aria-label="Size comparison of a human eye, a blue whale eye and a giant squid eye">
+<circle cx="80" cy="140" r="12" class="l"/><circle cx="80" cy="140" r="5" class="s"/><text x="46" y="190">Human</text><text x="46" y="206" class="m">2.4 cm</text>
+<circle cx="220" cy="140" r="38" class="l"/><circle cx="220" cy="140" r="14" class="s"/><text x="170" y="200">Blue whale</text><text x="170" y="216" class="m">about 15 cm</text>
+<circle cx="460" cy="120" r="105" class="l"/><circle cx="460" cy="120" r="40" class="s"/><circle cx="476" cy="104" r="10" class="b"/><text x="400" y="246">Giant squid</text><text x="490" y="246" class="m">about 27 cm</text>
+<line x1="355" y1="20" x2="565" y2="20" class="t"/><line x1="355" y1="14" x2="355" y2="26" class="t"/><line x1="565" y1="14" x2="565" y2="26" class="t"/>
+</svg>
+<figcaption><b>Plate 16. The biggest eyes.</b> Eyes drawn to the same scale. The giant squid's eye may have evolved to spot the faint glowing wake of a hunting sperm whale.</figcaption>
+</figure>
+
+<h3>Tubes, mirrors and odd pairs</h3>
+<p>In the twilight zone, the main job is spotting the silhouettes of prey or predators against the faint glow from above. Many fish there have evolved tubular eyes. These are cylinders pointing straight up, with a big lens at the top and a retina at the bottom. They give up a wide view in exchange for great sensitivity in one direction.</p>
+<p>The most famous is the barreleye, <i>Macropinna microstoma</i>. It was first described in 1939, from crushed, dead specimens hauled up in nets. Nobody saw what it really looks like until 2008. That year, scientists at the Monterey Bay Aquarium Research Institute filmed a living one with a robot submarine.</p>
+<p>Its head is covered by a clear dome full of fluid, like the canopy of a fighter jet. Inside the dome are two glowing green tubular eyes. The things that look like eyes on the front of its face are its nostrils.</p>
+<p>And the tubular eyes can turn inside the dome, from pointing straight up to pointing forward. So the fish can look up for its food and then follow it down to its mouth. On film it is uncanny. It is a face with fake eyes on the outside and real ones hidden under glass.</p>
+
+<figure>
+<svg viewBox="0 0 640 280" role="img" aria-label="The barreleye fish with a transparent dome over its head and green tubular eyes that rotate from pointing upward to forward">
+<path d="M120 180 Q160 110 300 120 L470 150 Q540 160 590 120 L600 210 Q540 180 470 200 L300 230 Q160 240 120 180Z" class="l"/>
+<path d="M150 170 Q170 40 300 60 Q360 70 360 130" class="so" stroke-dasharray="4 3"/><text x="230" y="40">Transparent dome</text>
+<rect x="230" y="80" width="22" height="64" rx="10" class="so"/><circle cx="241" cy="86" r="11" fill="#2bd96f" opacity=".85"/>
+<rect x="270" y="86" width="22" height="64" rx="10" class="so" transform="rotate(50 281 140)"/><circle cx="318" cy="112" r="10" fill="#2bd96f" opacity=".5"/>
+<path d="M241 30 V68" class="ao"/><path d="M330 104 l30 -10" class="ao" stroke-dasharray="3 3"/>
+<circle cx="140" cy="168" r="5" class="i"/><text x="40" y="214">Nostrils, not eyes</text><path d="M100 204 L134 174" class="t"/>
+<text x="380" y="70">Tubular eyes rotate</text><text x="380" y="86" class="m">from looking up to looking forward</text>
+</svg>
+<figcaption><b>Plate 17. The barreleye.</b> Its real eyes are the green tubes inside a clear, fluid-filled shield. They point up to spot silhouettes above and swivel forward to follow prey to the mouth.</figcaption>
+</figure>
+
+<p>Another twilight fish, the brownsnout spookfish, <i>Dolichopteryx longipes</i>, has split each eye in two. One part points up and uses a lens in the ordinary way. A second chamber points down and to the side. It makes its picture not with a lens but with a curved mirror, made of stacked plates of reflective crystal, angled to focus the faint flashes of light from below.</p>
+<p>It was described in 2009. It is the only animal with a backbone known to use a mirror to make a picture. That puts it in a very small club with the scallop and the ostracod.</p>
+<p>The cock-eyed squid, <i>Histioteuthis heteropsis</i>, solves the same problem another way. Its left eye is big, bulging and usually yellowish, and it points up. Its right eye is small and blue, and it points down.</p>
+<p>A study published in 2017 used years of deep-sea video to confirm how the work is divided. The big eye looks up to catch silhouettes against the dim sky, which takes as much light as possible. The small eye looks down to spot glints of living light, which are bright points and do not need a big eye. The squid swims at a tilt, so each eye points the right way.</p>
+<p>The yellow tint in the big eye may even filter out the blue glow of animals that hide their silhouettes by lighting up their bellies. That kind of camouflage is called counter-illumination. Everybody down there is trying to fool everybody else.</p>
+
+<h3>The secret searchlight</h3>
+<p>Most deep-sea animals cannot see red light at all. There is none in their world. A few predators take advantage of that.</p>
+<p>The stoplight loosejaw is a black dragonfish with a mouth that hinges open like a trap. Under its eyes it has a pair of light organs that make not blue light but deep red. Its prey cannot see the red beam. So the loosejaw has, in effect, a sniper scope its targets cannot see.</p>
+<p>To see its own red light, the loosejaw needs red-sensitive vision, and here it does something extraordinary. It seems to use a pigment made from chlorophyll, which it probably gets from its food, to boost its sensitivity to red.</p>
+<p>So a pigment that plants made to catch sunlight at the surface ends up deep in the dark, helping a fish see. Nothing is ever really thrown away.</p>
+
+<h3>Dozens of rods</h3>
+<p>Animals with backbones usually have one kind of rod opsin, for seeing in dim light. In 2019 scientists reading the genomes of deep-sea fish found that the silver spinyfin carries 38 copies of the rod opsin gene. Many of the copies are active, and each one is tuned a little differently. Several other deep-sea fish also have more than one.</p>
+<p>That suggests these fish might use their rods, which are normally color-blind, to tell apart the subtle shades of different living lights. If so, it is a kind of color vision invented all over again, for a world where every color is made by an animal.</p>
+
+<h3>Warm eyes, split eyes, borrowed eyes</h3>
+<p>Swordfish hunt by diving into cold, deep water. Cold slows the retina down, and that would turn fast-moving prey into a blur. The swordfish has an answer. It has a special heater organ, made from modified eye muscle, that warms its eyes and brain 10 to 15°C above the water around them.</p>
+<p>A 2005 study showed that warming the retina greatly improves its ability to follow fast motion. The swordfish keeps its eyes at working temperature in water that would otherwise slow them down. It has a heated windshield.</p>
+<p>At the other end of the ocean, right at the surface, the four-eyed fish of Central and South American estuaries swims with its eyes half in and half out of the water. Each eye has two pupils, one above the waterline and one below. Its lens is egg-shaped, thicker along the path used for seeing underwater, which makes up for the different ways light bends in air and in water.</p>
+<p>In effect, it wears bifocals. It can watch for birds overhead and food below at the same time. Many people my age would like to be able to do that.</p>
+<p>And then there is the Greenland shark. It can live for several centuries, and it spends its whole life in the dark, cold waters of the Arctic. Many are found with a parasitic crustacean, a copepod, hanging off the surface of each eye and damaging the cornea.</p>
+<p>Whether the sharks are much bothered is unclear. They seem to hunt by smell. It is the deep sea’s grimmest reminder that an eye is worth something only to an animal that needs it.</p>
+</section>
+
+<section class="wrap ch" id="c12">
+<div class="k">Chapter 12</div>
+<h2>Faces in the deep</h2>
+<div class="listen"><span>Listen to this chapter</span><audio controls preload="none" src="audio/12.mp3" aria-label="Listen to this chapter, read aloud"></audio></div>
+<p>Now back to the grouper, and to the question that started this book. Why do so many eyes in the sea seem strangely human?</p>
+<p>We have come all the way from rhodopsin to the barreleye, so we can give an answer in three parts. Some of the resemblance is inherited. Some is reinvented. And some of it is in the eye of the beholder.</p>
+
+<h3>Inherited: the family face</h3>
+<p>A grouper is an animal with a backbone, and so are you. Your last common ancestor lived something like 430 million years ago. It was a fish swimming in Silurian seas, and it already had a camera eye you would recognize today.</p>
+<p>The same basic parts got handed down to every fish, frog, lizard, bird and mammal since. A clear cornea. A colored iris with a pupil in the middle. A lens behind it. A retina at the back. Six muscles to move the eye around.</p>
+<p>So when a grouper looks at you, you are looking at a distant cousin’s version of your own eye. The resemblance is no coincidence. It is a family likeness. You have your great-great-great-and-so-on-grandfather’s eyes, and so does the grouper.</p>
+<p>The likeness is strongest in two things. The first is the round pupil, which most fish share with us. Many land animals have slit pupils instead. Ambush hunters like cats have vertical slits, and grazers like goats have horizontal ones. A round pupil looks more familiar to us than either.</p>
+<aside class="dyk" aria-label="Did you know?"><div class="q"><svg viewBox="0 0 22 14" aria-hidden="true"><path d="M1 7Q11-3 21 7Q11 17 1 7Z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="11" cy="7" r="3" fill="currentColor"/></svg>Did you know?</div><p>Most fish have no eyelids, so they sleep with their eyes open. That is why a resting fish can look wide awake and still ignore you completely.</p><p>They do sleep, or something very like it. They go still, respond less, and sometimes change color. In 2019 scientists found that sleeping zebrafish show brain activity resembling two kinds of sleep in mammals. Some parrotfish go further and wrap themselves in a bubble of mucus for the night.</p><p>Awake fish can miss you too. Looking up from underwater, a fish sees the whole sky, from straight overhead down to the horizon, squeezed into one bright circle about 97 degrees wide, called Snell’s window. Outside that circle the surface acts like a mirror and shows only the water below. A person standing back from the edge of a pond shows up as a small, squashed smear at the rim of the circle. Easy to miss, even for a fish that is looking.</p></aside>
+<p>The second is eye movement. Most fish can move their eyes. Many reef fish, groupers and wrasses among them, can move each eye on its own, swiveling it to fix on something interesting. An eye that turns to look at you, instead of a head that turns, is something we connect with paying attention. That is what unnerved me in the documentary.</p>
+<p>The sea mammals, the whales and dolphins and seals and sea lions, are even closer relatives. We shared an ancestor with them perhaps 90 million years ago. Their eyes have eyelids and tear glands. Seals have a big, dark iris that gives them the damp look of a dog.</p>
+<aside class="dyk" aria-label="Did you know?"><div class="q"><svg viewBox="0 0 22 14" aria-hidden="true"><path d="M1 7Q11-3 21 7Q11 17 1 7Z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="11" cy="7" r="3" fill="currentColor"/></svg>Did you know?</div><p>Cats, crocodiles and sharks have a mirror behind the retina called a tapetum. It gives light a second pass through the photoreceptors, and it is why their eyes shine in a flashlight beam.</p><p>Reindeer change theirs with the seasons, from gold in the Arctic summer to deep blue in the long winter twilight.</p></aside>
+<p>Seals have big eyes for a good reason. They hunt in dim water, and their pupils open enormously, the way a cat’s do, to gather light. Then up in the bright sunshine above the water, the pupils close down to tiny pinholes.</p>
+
+<h3>Reinvented: the octopus</h3>
+<p>The octopus is the hard case, and the most interesting one. It shares no camera-eyed ancestor with us at all. Our last common ancestor was probably a small, simple creature with a couple of light-sensitive cells at most.</p>
+<p>Everything else evolved separately in the two families. The lens, the iris, the cornea, the muscles that move the eye, the folds of skin that work like eyelids. That the octopus eye looks so much like ours is a monument to convergence. The physics of making a sharp, bright, adjustable picture underwater leaves very few good solutions, and both families found the same one.</p>
+<p>The resemblance breaks down at the pupil. Octopus pupils are usually horizontal bars. Cuttlefish have W-shaped pupils. Some squid have pupils shaped like crescents or the letter U.</p>
+<p>Then there is the puzzle of color. Most octopuses and squid and their relatives seem to have only one type of photoreceptor. That should make them color-blind, and laboratory tests mostly say they are. And yet they camouflage themselves beautifully against colorful backgrounds.</p>
+<p>In 2016 a father-and-son team suggested that the odd pupils might be the answer. A lens focuses different colors at slightly different distances. This flaw is called chromatic aberration, and camera makers work hard to get rid of it. A wide, off-center pupil makes it worse.</p>
+<p>So by adjusting its focus, an octopus might be able to tell colors apart by noticing which ones come into sharp focus. That would get color information out of a single type of receptor. The idea is unproven, and people argue about it. But it shows how the familiar-looking octopus eye might work in ways that are not familiar at all.</p>
+
+<figure class="wide">
+<svg viewBox="0 0 760 196" role="img" aria-label="Pupil shapes of six animals: human round, cat vertical slit, goat horizontal bar, octopus horizontal rectangle, cuttlefish W shape and gecko slit with pinholes">
+<g transform="translate(20 30)"><ellipse cx="55" cy="60" rx="52" ry="40" class="l"/><circle cx="55" cy="60" r="30" class="so"/><circle cx="55" cy="60" r="12" class="i"/><text x="10" y="132">Human</text><text x="10" y="148" class="m">Round</text></g>
+<g transform="translate(140 30)"><ellipse cx="55" cy="60" rx="52" ry="40" class="l"/><circle cx="55" cy="60" r="34" class="so"/><ellipse cx="55" cy="60" rx="5" ry="30" class="i"/><text x="10" y="132">Cat</text><text x="10" y="148" class="m">Vertical slit</text></g>
+<g transform="translate(260 30)"><ellipse cx="55" cy="60" rx="52" ry="40" class="l"/><circle cx="55" cy="60" r="34" class="so"/><rect x="24" y="53" width="62" height="14" rx="6" class="i"/><text x="10" y="132">Goat</text><text x="10" y="148" class="m">Horizontal bar</text></g>
+<g transform="translate(380 30)"><ellipse cx="55" cy="60" rx="52" ry="40" class="l"/><circle cx="55" cy="60" r="34" class="so"/><rect x="26" y="50" width="58" height="20" rx="3" class="i"/><text x="10" y="132">Octopus</text><text x="10" y="148" class="m">Rectangle</text></g>
+<g transform="translate(500 30)"><ellipse cx="55" cy="60" rx="52" ry="40" class="l"/><circle cx="55" cy="60" r="34" class="so"/><path d="M26 44 Q34 80 44 72 Q55 50 66 72 Q76 80 84 44" class="i" stroke="var(--ink)" stroke-width="7" fill="none" stroke-linejoin="round"/><text x="10" y="132">Cuttlefish</text><text x="10" y="148" class="m">W-shaped</text></g>
+<g transform="translate(620 30)"><ellipse cx="55" cy="60" rx="52" ry="40" class="l"/><circle cx="55" cy="60" r="34" class="so"/><path d="M55 28 Q50 44 55 50 Q60 56 55 62 Q50 68 55 74 Q60 82 55 92" stroke="var(--ink)" stroke-width="2" fill="none"/><circle cx="55" cy="50" r="3" class="i"/><circle cx="55" cy="62" r="3" class="i"/><circle cx="55" cy="74" r="3" class="i"/><text x="10" y="132">Gecko</text><text x="10" y="148" class="m">Slit of pinholes</text></g>
+</svg>
+<figcaption><b>Plate 18. Pupils.</b> Pupil shape is tuned to lifestyle. Vertical slits suit ambush hunters that judge distance; horizontal bars give grazing animals a panoramic view of the horizon; a gecko's slit closes to a row of pinholes in daylight.</figcaption>
+</figure>
+
+<h3>In the beholder: a brain built to find eyes</h3>
+<p>The third part of the answer has nothing to do with fish. It is about whoever is doing the looking.</p>
+<p>Human brains are extraordinarily good at finding faces, and above all eyes. Newborn babies, minutes old, would rather look at a pattern that resembles a face than at a scrambled version of the same pattern. Grown-ups see faces in electrical outlets and the fronts of cars and burnt toast. This is called pareidolia. Parts of the brain respond specially to faces, and our attention jumps to eyes before almost anything else in a scene.</p>
+<p>Evolution has been taking advantage of eye-detection for hundreds of millions of years, long before there were any people to fool. Many butterflies, moths and fish carry eyespots. These are round markings with a dark middle and a pale ring, and they look like eyes.</p>
+<p>The four-eye butterflyfish of Caribbean reefs has a big black spot near its tail and a dark stripe hiding its real eye. This seems to confuse predators about which end is the front and which way it will bolt. Owl butterflies flash eyespots that some people think mimic an owl’s face.</p>
+<p>Experiments with birds have shown that eyespots really do discourage attacks. Probably they set off an ancient alarm that says: something is looking at me. If even a bird’s brain reacts to a crude painted eye, it is no wonder ours react to the real, round, moving eye of a fish.</p>
+<p>So the grouper’s gaze feels human because, in large part, it is shared. It is an inheritance from the fish who are our ancestors too. The octopus’s gaze feels human because physics pushed it into the same design. And both feel as if they are looking at us because our own brains are tuned, out of evolutionary necessity, to treat every eye as a possible mind.</p>
+<p>Was the grouper really sizing up the camera? That is another question. Groupers are clever fish. Some kinds hunt together with moray eels, signaling to them with shakes of the head. So it may well have been taking a look. I like to think it was.</p>
+</section>
+
+<section class="part" id="part5"><div class="in">
+<div class="k">Part five</div>
+<h2>Us</h2>
+<p>The human eye is not the sharpest on Earth, or the most sensitive, or the most colorful. What makes it unusual is what sits behind it, and what it says to other people.</p>
+<svg viewBox="0 0 520 200" aria-hidden="true"><g fill="none" stroke="#7cc6df" stroke-width="1.3"><path d="M60 100 Q260 -10 460 100 Q260 210 60 100Z"/><circle cx="260" cy="100" r="54"/><circle cx="260" cy="100" r="22" fill="#ff5a36" stroke="none"/><circle cx="276" cy="86" r="6" fill="#fff" stroke="none"/></g></svg>
+</div></section>
+
+<section class="wrap ch" id="c13">
+<div class="k">Chapter 13</div>
+<h2>The human eye</h2>
+<div class="listen"><span>Listen to this chapter</span><audio controls preload="none" src="audio/13.mp3" aria-label="Listen to this chapter, read aloud"></audio></div>
+<p>A grown-up human eye is a slightly squashed ball about 24 millimeters across. It weighs around seven grams, about as much as a few sugar cubes.</p>
+<p>Light comes in through the cornea, the clear dome at the front. The cornea does most of the focusing. It bends light so strongly in air that we see poorly underwater. Water and cornea are nearly the same density, so the bending is lost. That is why everything is blurry when you open your eyes in a swimming pool.</p>
+<p>Behind the cornea is the iris, a ring of muscle. It adjusts the pupil from about two millimeters across in bright sunlight to about eight in the dark. Behind that sits the lens. In young people it is soft and can change shape to focus on things up close. With age it slowly stiffens, until by their mid-forties most people need reading glasses. Nobody asks for this. It just happens.</p>
+
+<figure class="wide">
+<svg viewBox="0 0 760 360" role="img" aria-label="Labelled cross-section of the human eye showing cornea, iris, lens, retina, fovea, optic nerve and blind spot">
+<circle cx="380" cy="180" r="140" class="l"/><circle cx="380" cy="180" r="136" class="p"/>
+<path d="M244 124 Q214 180 244 236" class="so" stroke-width="3"/>
+<path d="M252 132 V160 M252 200 V228" class="l" stroke-width="5"/>
+<ellipse cx="276" cy="180" rx="16" ry="34" class="s" opacity=".5"/>
+<path d="M330 50 A136 136 0 0 1 330 310" class="ao" stroke-width="5" transform="rotate(0)"/>
+<path d="M440 62 A136 136 0 0 1 516 180 A136 136 0 0 1 440 298" class="ao" stroke-width="5"/>
+<path d="M509 178 q6 4 0 8" class="b" stroke="var(--bg)" stroke-width="6"/>
+<path d="M500 214 Q560 226 640 236" class="l" stroke-width="10" opacity=".85"/>
+<path d="M150 150 L520 182 M150 210 L520 178" class="t" stroke-dasharray="4 4"/>
+<g><text x="140" y="100">Cornea</text><path d="M180 106 L236 140" class="t"/>
+<text x="150" y="280">Iris and pupil</text><path d="M200 266 L248 220" class="t"/>
+<text x="260" y="330">Lens</text><path d="M276 316 L276 218" class="t"/>
+<text x="540" y="140">Fovea</text><text x="540" y="156" class="m">dense cones, sharpest vision</text><path d="M536 150 L518 176" class="t"/>
+<text x="560" y="270">Optic nerve</text><text x="560" y="286" class="m">about 1 million fibers</text>
+<text x="520" y="320">Blind spot</text><path d="M540 306 L506 214" class="t"/>
+<text x="420" y="40">Retina</text><text x="420" y="56" class="m">about 100 million rods, 6 million cones</text></g>
+</svg>
+<figcaption><b>Plate 19. The human eye.</b> The cornea does most of the focusing and the lens fine-tunes it. Light lands on the retina (red), sharpest at the fovea. Signals leave through the optic nerve, which creates a blind spot where it exits.</figcaption>
+</figure>
+
+<h3>A small sharp center</h3>
+<p>The retina holds roughly 100 million rods, which work in dim light and see only in shades of gray. It also holds about six million cones, which work in daylight and see color.</p>
+<aside class="dyk" aria-label="Did you know?"><div class="q"><svg viewBox="0 0 22 14" aria-hidden="true"><path d="M1 7Q11-3 21 7Q11 17 1 7Z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="11" cy="7" r="3" fill="currentColor"/></svg>Did you know?</div><p>The cells in the middle of your lens are as old as you are, or a little older. They formed before you were born, and they are never replaced. Some of the proteins in them are among the oldest in your body.</p></aside>
+<p>They are not spread evenly. In the middle of the retina is a pit about a third of a millimeter across, called the foveola. There the cones are packed in at an extraordinary density, and there are no rods at all. It is the only part of the retina that sees sharply.</p>
+<p>Hold your thumb out at arm’s length. Your thumbnail covers about the area you see in fine detail. Everything else is a blur. You do not notice, because your eyes never stop moving.</p>
+<p>Those movements are called saccades. They happen about three times a second, flicking the fovea from one interesting thing to the next. During each one, the brain mostly switches vision off, so you do not see the world smear. You are blind for a good part of every day, and you have never noticed. Imagine that.</p>
+<p>Between saccades the eye holds still for a fraction of a second. Even then it trembles with tiny movements. Those keep the picture from fading, because photoreceptors stop responding to a picture that never changes.</p>
+<p>So the rich, steady, sharp world you experience is, in a real sense, made up. The brain stitches together glimpses from the fovea. It fills in the blind spot. It guesses at colors out at the edges, where there are few cones. Then it hands you the result as one smooth whole and says nothing about how it was done.</p>
+<p>Chapter 1 promised that the third rung of the ladder, making a picture, needs more than an eye. Here is the proof. In humans, the job takes up a large part of the brain’s outer layer.</p>
+<p>The connection is narrower than you would think. About a million nerve fibers leave each eye, carrying roughly as much information as an early broadband connection. The retina squeezes the picture hard before sending it. It reports mostly edges and contrasts and changes, not raw brightness. It is less like a camera sending a photograph and more like an editor sending notes on what has changed. I know something about editors.</p>
+
+<h3>The white of the eye</h3>
+<p>One thing about the human eye is unusual among primates, and it has a lot to do with why we read meaning into other eyes. It is the white.</p>
+<p>In 1997 two Japanese researchers, Hiromi Kobayashi and Shiro Kohshima, compared the eyes of nearly half of all the kinds of primates. They found that humans show far more of the white around the iris, called the sclera, than most other primates do. Our sclera is also unusually pale, so it stands out sharply against the colored iris. In many other primates the sclera is darker or less exposed, and that makes it harder to tell where they are looking.</p>
+
+<figure>
+<svg viewBox="0 0 640 220" role="img" aria-label="Comparison of a human eye with an exposed white sclera and a primate eye with a darker, less visible sclera">
+<g transform="translate(40 40)"><path d="M0 60 Q120 -20 240 60 Q120 140 0 60Z" class="l"/><circle cx="160" cy="60" r="34" class="s"/><circle cx="160" cy="60" r="14" class="i"/><circle cx="170" cy="50" r="5" class="b"/><text x="40" y="140">Human</text><text x="40" y="156" class="m">Pale, exposed sclera: gaze direction is obvious</text></g>
+<g transform="translate(360 40)"><path d="M0 60 Q120 -20 240 60 Q120 140 0 60Z" class="i" opacity=".55"/><path d="M0 60 Q120 -20 240 60 Q120 140 0 60Z" class="l"/><circle cx="160" cy="60" r="36" fill="#5a3a22"/><circle cx="160" cy="60" r="14" class="i"/><circle cx="170" cy="50" r="5" class="b"/><text x="30" y="140">Many other primates</text><text x="30" y="156" class="m">Darker or less visible sclera</text></g>
+</svg>
+<figcaption><b>Plate 20. A signaling eye.</b> Humans' high-contrast eyes make the direction of gaze easy to see from a distance. Researchers have suggested this evolved to aid cooperation. Some recent studies find more variation in ape sclera color than early work suggested.</figcaption>
+</figure>
+
+<p>The researchers proposed what became known as the cooperative eye hypothesis. It says our eyes evolved to advertise where we are looking, because in a very social, cooperative species it helps to share your attention with others.</p>
+<p>Later experiments backed this up. In one 2007 study, human babies tended to follow the direction of a grown-up’s eyes even when the head stayed still. Chimpanzees mostly followed the head. More recent work has found that some apes have paler and more varied sclera than people first thought. So the difference between us and them may be one of degree.</p>
+<p>How unusual our eyes really are is still being argued about. But here is the idea, and I find it hard to shake. Most animals’ eyes are built to see. Human eyes are built to see and to be seen. We are a species that reads intentions in eyes. That is the instinct the grouper set off in me.</p>
+
+<h3>An eye out of its environment</h3>
+<p>Our eyes evolved for life outdoors. Now we use them indoors most of the day. You can see the results in any classroom.</p>
+<p>Myopia, or nearsightedness, is when the eyeball grows too long and faraway things look blurry. It has become dramatically more common in recent decades, especially in East Asia. In some cities there, the great majority of young adults are now nearsighted. A widely quoted 2016 projection estimated that around half the people in the world could be nearsighted by 2050.</p>
+<p>For a long time people blamed reading, and then screens. The main cause seems to be something else: not enough daylight. Studies from several countries have found that children who spend more time outdoors are less likely to become nearsighted.</p>
+<p>The leading explanation is that bright light makes the retina release a chemical called dopamine, which tells the eye to slow down its growing. Indoor light, even in a well-lit room, is usually tens to hundreds of times dimmer than daylight.</p>
+<p>So here is an organ whose shape is set by sunlight, an inheritance from those first cells measuring the brightness of the sea. Keep the sunlight away from it, and it grows wrong. Several countries now encourage schools to give children more time outside. It may be the cheapest eye treatment ever invented. Go outside and play. Your grandmother was right.</p>
+</section>
+
+<section class="wrap ch" id="c14">
+<div class="k">Chapter 14</div>
+<h2>Losing sight, lending sight</h2>
+<div class="listen"><span>Listen to this chapter</span><audio controls preload="none" src="audio/14.mp3" aria-label="Listen to this chapter, read aloud"></audio></div>
+<p>Eyes are expensive. The retina is one of the hungriest tissues in the body, and the parts of the brain that handle vision cost even more. So when an animal moves into permanent darkness, evolution does not just let its eyes sit there unused. It takes them apart.</p>
+
+<h3>The cavefish</h3>
+<p>The clearest example is the Mexican tetra, <i>Astyanax mexicanus</i>. It is a small fish that comes in two kinds. One lives in rivers and has normal eyes.</p>
+<p>The other lives in dozens of caves in northeastern Mexico, in water that has been pitch black for perhaps hundreds of thousands of years. It has no working eyes at all. Where its eyes would be, there are patches of skin. Remarkably, the cave fish seem to have lost their eyes separately in several different caves. Nature ran the same experiment over and over and got the same answer.</p>
+<aside class="dyk" aria-label="Did you know?"><div class="q"><svg viewBox="0 0 22 14" aria-hidden="true"><path d="M1 7Q11-3 21 7Q11 17 1 7Z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="11" cy="7" r="3" fill="currentColor"/></svg>Did you know?</div><p>Cavefish from different caves lost their eyes through different genetic changes. When scientists bred fish from two separate caves together, some of the offspring could see, at least partly, and often only while they were young.</p><p>Each cave had broken the eye in its own way, so the parents’ genes could patch each other’s holes.</p></aside>
+<p>Cavefish embryos still start to grow eyes. Then, early on, the lens dies. Without it, the rest of the eye stops growing, falls apart and sinks under the skin.</p>
+<p>Part of the cause seems to be a gene called <i>sonic hedgehog</i>, which is more active in the cave fish. Yes, that is really its name. Biologists are people too. The same gene also enlarges the fish’s jaws and taste buds, so losing eyes and gaining other senses may go together.</p>
+<p>The energy saved is considerable. One 2015 study estimated that the eye and the visual brain of a young river fish use between 5 and 15 percent of its resting energy. That is a big saving for an animal that lives where food is scarce.</p>
+<p>Blind cave salamanders and cave crayfish tell similar stories. So do the blind mole rats of the Middle East. Their tiny eyes are buried under skin, but they still contain light-sensitive cells that keep the animal’s clock in time with the day. Even when seeing is gone, the oldest job of all, telling the time, often hangs on.</p>
+
+<h3>Mending eyes</h3>
+<p>For human beings, losing sight works the other way around. It is a disease, not an adaptation, and medicine has spent centuries fighting it.</p>
+<p>In cataract surgery, a clouded lens is removed and, these days, replaced with a plastic one. It is one of the most common operations in the world, and one of the most effective. But inherited diseases of the retina, in which the photoreceptors themselves die, were beyond help for a long time.</p>
+<p>That has begun to change. In 2017, American regulators approved the first gene therapy for an inherited disease. It treats a rare kind of retinal decay caused by faults in a gene called <i>RPE65</i>, which is needed to recycle retinal after each photon has flipped it.</p>
+<p>Patients get a harmless virus carrying a working copy of the gene, injected under the retina. Many of the treated patients, some of whom could barely see, gained enough vision to get around in dim light. The eye is a perfect target for treatments like this. It is small, easy to reach, and partly hidden from the immune system.</p>
+
+<h3>The alga's gift</h3>
+<p>But replacing a gene only helps if the photoreceptors are still alive. In the most common inherited retinal disease, retinitis pigmentosa, they eventually die. The ganglion cells often survive. Those are the retinal nerve cells that send signals to the brain. What if they could be taught to sense light themselves?</p>
+<p>This is where the story loops back to its beginning. Remember <i>Chlamydomonas</i>, the green alga from Chapter 3, steering around ponds with its eyespot and its light-gated channelrhodopsins.</p>
+<p>Starting in 2005, neuroscientists learned to put channelrhodopsin genes into nerve cells, so that the cells would fire when light hit them. This is called optogenetics. It transformed neuroscience. It let researchers switch particular circuits in the brain on and off with flashes of light. And it offered a way to give back a measure of sight.</p>
+<p>In 2021, a team led by José-Alain Sahel reported the first partial recovery of vision in a blind person using optogenetics. The patient was a man in his late fifties. He had been blind for decades from retinitis pigmentosa.</p>
+<p>He got an injection carrying the gene for a channelrhodopsin from a relative of <i>Chlamydomonas</i>, tuned to amber light. His ganglion cells were far less sensitive than real photoreceptors. So he wore special goggles that filmed the scene in front of him and projected it onto his retina as bright amber pulses.</p>
+<p>After months of training, he could find, touch and count objects on a table. He could see the white stripes of a pedestrian crossing. It was crude vision, a long way from normal sight. But it was vision. And it came from a light sensor that evolved to steer a single-celled alga toward the sun.</p>
+
+<figure class="wide">
+<svg viewBox="0 0 760 260" role="img" aria-label="How optogenetic therapy works: a light-sensing gene from an alga is delivered to surviving retinal cells, and goggles project amber light onto them">
+<g transform="translate(20 30)"><ellipse cx="70" cy="90" rx="44" ry="62" class="so"/><g class="a"><circle cx="102" cy="76" r="4"/><circle cx="102" cy="86" r="4"/><circle cx="102" cy="96" r="4"/></g><path d="M50 30 q-14 -24 -36 -28 M90 30 q14 -24 36 -28" class="l"/><text x="10" y="186">1. A green alga</text><text x="10" y="202" class="m">has channelrhodopsin</text><text x="10" y="218" class="m">in its eyespot</text></g>
+<path d="M170 120 H230" class="l"/><path d="M222 114 l8 6 l-8 6" class="l"/>
+<g transform="translate(250 30)"><rect x="10" y="60" width="110" height="60" rx="30" class="so"/><path d="M30 90 h70" class="ao" stroke-width="4"/><text x="10" y="186">2. The gene goes into</text><text x="10" y="202" class="m">a harmless virus,</text><text x="10" y="218" class="m">injected into the eye</text></g>
+<path d="M390 120 H450" class="l"/><path d="M442 114 l8 6 l-8 6" class="l"/>
+<g transform="translate(470 10)"><circle cx="90" cy="110" r="76" class="l"/><path d="M150 64 A76 76 0 0 1 150 156" class="ao" stroke-width="5"/><g class="a"><circle cx="146" cy="84" r="4"/><circle cx="152" cy="104" r="4"/><circle cx="152" cy="124" r="4"/><circle cx="146" cy="142" r="4"/></g><rect x="-34" y="92" width="40" height="36" rx="6" class="i"/><path d="M6 100 L146 84 M6 120 L146 142" stroke="#ffad33" stroke-width="2" fill="none"/><text x="-20" y="212">3. Goggles project amber light;</text><text x="-20" y="228" class="m">surviving retinal cells now respond</text></g>
+</svg>
+<figcaption><b>Plate 21. Lending sight.</b> In optogenetic therapy, a light-sensitive channel first found in algae is added to surviving cells in a blind retina. Goggles convert the scene into bright amber pulses those cells can detect.</figcaption>
+</figure>
+<p>There is something right about that. Nearly four billion years after the first cells learned to tell light from dark, a protein from one of those early families has crossed over into a human retina. It was kept and passed down through countless generations of pond scum. Now it has given a blind man back a glimpse of the world.</p>
+<p>The eye, it turns out, was never really one invention. It was a toolbox, shared by all of life. We have only just begun to borrow from it on purpose. Imagine that.</p>
+</section>
+
+<section class="wrap ch" id="epilogue">
+<div class="k">Epilogue</div>
+<h2>The return gaze</h2>
+<div class="listen"><span>Listen to the epilogue</span><audio controls preload="none" src="audio/15.mp3" aria-label="Listen to the epilogue, read aloud"></audio></div>
+<p>It is tempting to tell the history of the eye as a ladder, with a bacterium on the bottom rung and a human being at the top. The evidence in this book says otherwise.</p>
+<p>Sensing light is not a ladder. It is a huge, branching bush, and at the tip of every branch sits a solution suited to the life of whoever lives there. A plant’s dozen sensors are plenty for a plant. A scallop’s 200 mirror eyes do fine for a scallop. The mantis shrimp’s barcode scanner suits a reef brawler. The giant squid’s soccer-ball eye is exactly what an animal hunted by sperm whales needs. There is no best eye. There are only eyes that fit.</p>
+<p>Two ideas run through all of them.</p>
+<p>The first is that life’s machinery is deeply the same everywhere. The same retinal flips in the rods of your eye and in the purple membrane of a salt-loving archaeon. The same flavin sensors set the clocks of molds and of mammals. The same family of genes lays down eyes in flies and in mice. Every eye in this book was built from a shared inheritance. It is older than animals. It is older than plants. It is older, perhaps, than the split between bacteria and archaea. We are all in this together, and we have been from the start.</p>
+<p>The second idea is convergence. Faced with the same physics, life keeps coming up with the same answers. Lenses that get denser toward the middle evolved in fish and in squid. Mirrors evolved in scallops, in ostracods and in one deep-sea fish. Camera eyes evolved in animals with backbones, in octopuses, in spiders, in jellyfish and, astonishingly, in a single-celled plankton.</p>
+<p>Physics sets the problem, and there are only so many good solutions. That is why so many eyes look alike. It is not because they are all copies of one original. It is because they are all answers to the same question.</p>
+<p>Which brings us back to the sea, and to the eye that started all this. When a fish or an octopus looks at us and we feel that strange flicker of recognition, we are responding to three things at once.</p>
+<p>We are seeing a family resemblance, inherited from a fish that swam more than 400 million years ago. We are seeing a design reinvented by families of animals that last shared an ancestor before there were any eyes at all. And we are seeing it through a brain that has been shaped, over millions of years, to find eyes and to wonder what is behind them.</p>
+<p>Maybe that last part is the most human thing of all. Every animal with eyes looks at the world. As far as we know, only one of them wonders what the world sees when it looks back.</p>
+<p>I hope the grouper is doing well.</p>
+</section>
+<style>.fg{padding:64px 0 20px}.fg h2{font-size:clamp(34px,6vw,48px);margin-bottom:18px}.fe{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid var(--rule)}.fe svg{width:60px;height:60px}.fe h3{font-size:22px;margin:0 0 2px}.fe .lbl{font-size:13px;color:var(--sea);margin:0 0 6px}.fe p{margin:0}@media print{.fg{break-before:page;padding:0}.fg h2{font-size:26pt}.fe{break-inside:avoid;padding:8pt 0;gap:10pt}.fe h3{font-size:13pt}.fe .lbl{font-size:8.5pt}.fe svg{width:46px;height:46px}}</style>
+<section class="wrap fg" id="guide"><div class="k lbl" style="color:var(--acc);font-weight:600">Field guide</div><h2>Twenty-one remarkable eyes</h2>
+<div class="listen"><span>Listen to the field guide</span><audio controls preload="none" src="audio/16.mp3" aria-label="Listen to the field guide, read aloud"></audio></div><p>A quick reference to the organizms in this book, from microbes to people, with the optical design each uses. The small diagrams show the design type, not the animal.</p>
+<div class="fe"><svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="20" class="so"/><circle cx="44" cy="30" r="4" class="a"/><path d="M2 22 H14 M2 38 H14" class="ao"/></svg><div><h3>Halobacterium salinarum</h3><p class="lbl">Archaeon · Molecular sensors only</p><p>A salt-loving microbe whose membranes are stained purple by bacteriorhodopsin, a light-driven pump. Two further rhodopsins act purely as sensors, telling its motor when to reverse. It is the clearest living demonstration of light as food and light as information inside one cell.</p></div></div>
+<div class="fe"><svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="20" class="so"/><circle cx="44" cy="30" r="4" class="a"/><path d="M2 22 H14 M2 38 H14" class="ao"/></svg><div><h3>Synechocystis</h3><p class="lbl">Bacterium · Whole cell as a lens</p><p>A cyanobacterium about three thousandths of a millimeter wide. Its round body focuses incoming light to a bright spot on the far side, which tells it where the light is coming from. It creeps toward the light on hair-like pili.</p></div></div>
+<div class="fe"><svg viewBox="0 0 60 60" aria-hidden="true"><ellipse cx="30" cy="32" rx="16" ry="22" class="so"/><circle cx="40" cy="26" r="3" class="a"/><circle cx="40" cy="34" r="3" class="a"/><path d="M24 12 q-6 -8 -14 -10 M36 12 q6 -8 14 -10" class="l"/></svg><div><h3>Chlamydomonas</h3><p class="lbl">Green alga · Shaded eyespot</p><p>A single swimming cell with an orange eyespot of carotenoid droplets. The pigment shades light-gated channels on one side, and the cell's rotation turns that into a steering signal. Those channels, channelrhodopsins, are now used to control neurons and to restore partial sight.</p></div></div>
+<div class="fe"><svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="22" class="l"/><path d="M18 12 A22 22 0 0 0 18 48" class="ao" stroke-width="3"/><circle cx="50" cy="30" r="7" class="s" opacity=".6"/></svg><div><h3>Warnowiid dinoflagellates</h3><p class="lbl">Plankton · Camera inside one cell</p><p>Rare marine plankton with an ocelloid: a lens built from mitochondria over a pigmented cup built from plastids. It is the only camera-like eye known in a single-celled organizm. Its exact use is still uncertain.</p></div></div>
+<div class="fe"><svg viewBox="0 0 60 60" aria-hidden="true"><path d="M30 56 V24 q0 -10 10 -16" class="l"/><path d="M40 8 q8 -2 10 -8" class="l"/><circle cx="40" cy="9" r="4" class="a"/><path d="M58 4 L44 8" class="ao"/></svg><div><h3>Canary grass seedling</h3><p class="lbl">Plant · No optics; tip senses blue light</p><p>The subject of the Darwins' 1880 experiment. Its shoot tip senses the direction of blue light through phototropins and sends the hormone auxin to the shaded side, bending the stem toward the sun.</p></div></div>
+<div class="fe"><svg viewBox="0 0 60 60" aria-hidden="true"><path d="M30 58 V34" class="l"/><path d="M30 34 q-12 -8 -9 -22 q4 -10 9 -10 q6 0 9 10 q3 14 -9 22Z" class="so"/><circle cx="30" cy="31" r="3" class="a"/><path d="M26 4 q4 -6 8 0Z" class="i"/></svg><div><h3>Pilobolus</h3><p class="lbl">Fungus · Lens-shaped bulb</p><p>A dung fungus whose transparent bulb focuses light on a sensitive patch at its base. Once the stalk points at the sun, the bulb bursts and launches a cap of spores up to two meters, clear of the dung and onto fresh grass.</p></div></div>
+<div class="fe"><svg viewBox="0 0 60 60" aria-hidden="true"><ellipse cx="30" cy="32" rx="16" ry="22" class="so"/><circle cx="40" cy="26" r="3" class="a"/><circle cx="40" cy="34" r="3" class="a"/><path d="M24 12 q-6 -8 -14 -10 M36 12 q6 -8 14 -10" class="l"/></svg><div><h3>Platynereis larva</h3><p class="lbl">Marine worm · Two-cell eye</p><p>The simplest animal eye: one photoreceptor and one pigment cell, wired directly to the cilia that move the larva. It is the living version of the prototype Darwin imagined.</p></div></div>
+<div class="fe"><svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="22" class="l"/><path d="M18 12 A22 22 0 0 0 18 48" class="ao" stroke-width="3"/><circle cx="50" cy="30" r="7" class="s" opacity=".6"/></svg><div><h3>Box jellyfish</h3><p class="lbl">Cnidarian · 24 eyes of four types</p><p>Four weighted sensory clusters, each with six eyes including two with true lenses. The upper lens eyes look up through the sea surface at the mangrove canopy, keeping the animal near its food, all without a brain.</p></div></div>
+<div class="fe"><svg viewBox="0 0 60 60" aria-hidden="true"><path d="M44 10 Q8 8 8 30 Q8 52 44 50" class="l"/><path d="M42 16 Q14 16 14 30 Q14 44 42 44" class="ao" stroke-width="3"/><path d="M44 10 V26 M44 34 V50" class="l"/></svg><div><h3>Nautilus</h3><p class="lbl">Cephalopod · Pinhole</p><p>A lineage about 500 million years old with a lensless pinhole eye open to the sea. It can adjust its pupil but cannot escape the pinhole's trade-off between a sharp image and a bright one.</p></div></div>
+<div class="fe"><svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="22" class="l"/><path d="M12 14 Q4 30 12 46" stroke="var(--ink)" stroke-width="4" fill="none"/><path d="M20 20 Q26 30 20 40" class="ao" stroke-width="3"/><circle cx="48" cy="30" r="6" class="so"/></svg><div><h3>Scallop</h3><p class="lbl">Bivalve · Concave mirror, up to 200 eyes</p><p>Each blue eye on the edge of the mantle has a mirror of square guanine crystals that focuses light back onto two retinas. The eyes may act together as a perimeter alarm against predators.</p></div></div>
+<div class="fe"><svg viewBox="0 0 60 60" aria-hidden="true"><path d="M6 50 A28 28 0 0 1 54 50" class="l"/><g class="so"><circle cx="11" cy="38" r="4"/><circle cx="18" cy="28" r="4"/><circle cx="30" cy="23" r="4"/><circle cx="42" cy="28" r="4"/><circle cx="49" cy="38" r="4"/></g></svg><div><h3>Trilobite</h3><p class="lbl">Extinct arthropod · Compound eye with calcite lenses</p><p>Among the oldest well-preserved eyes, around 530 million years old. Lenses were made of calcite crystals aligned to avoid double images; some species had doublet lenses that corrected spherical aberration.</p></div></div>
+<div class="fe"><svg viewBox="0 0 60 60" aria-hidden="true"><path d="M4 44 Q30 4 56 44" class="l"/><g class="s"><circle cx="8" cy="48" r="3"/><circle cx="18" cy="51" r="3"/><circle cx="30" cy="52" r="3"/><circle cx="42" cy="51" r="3"/><circle cx="52" cy="48" r="3"/></g></svg><div><h3>Chiton</h3><p class="lbl">Mollusc · Hundreds of aragonite lenses</p><p>A rock-clinging mollusk with tiny eyes set into its armored shell plates, each with a mineral lens. They form crude images, enough to notice the shadow of a predator.</p></div></div>
+<div class="fe"><svg viewBox="0 0 60 60" aria-hidden="true"><path d="M6 50 A28 28 0 0 1 54 50" class="l"/><g class="so"><circle cx="11" cy="38" r="4"/><circle cx="18" cy="28" r="4"/><circle cx="30" cy="23" r="4"/><circle cx="42" cy="28" r="4"/><circle cx="49" cy="38" r="4"/></g></svg><div><h3>Dragonfly</h3><p class="lbl">Insect · Apposition compound eye</p><p>Up to about 30,000 facets per eye, wrapping nearly around the head, with a zone of sharper facets pointed where prey appears against the sky. Dragonflies catch most of the insects they chase.</p></div></div>
+<div class="fe"><svg viewBox="0 0 60 60" aria-hidden="true"><path d="M6 50 A28 28 0 0 1 54 50" class="l"/><g class="so"><circle cx="11" cy="38" r="4"/><circle cx="18" cy="28" r="4"/><circle cx="30" cy="23" r="4"/><circle cx="42" cy="28" r="4"/><circle cx="49" cy="38" r="4"/></g></svg><div><h3>Mantis shrimp</h3><p class="lbl">Crustacean · Compound eye with a sensory band</p><p>Up to 12 color receptor types plus ultraviolet and polarization receptors, and the only known animal to see circularly polarized light. It seems to recognize colors fast rather than finely.</p></div></div>
+<div class="fe"><svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="22" class="l"/><path d="M18 12 A22 22 0 0 0 18 48" class="ao" stroke-width="3"/><circle cx="50" cy="30" r="7" class="s" opacity=".6"/></svg><div><h3>Jumping spider</h3><p class="lbl">Arachnid · Camera eyes with movable, layered retinas</p><p>Its big front eyes are long tubes whose retinas can be moved to scan a scene. Layers of retina at different depths let it judge distance from blur before it leaps.</p></div></div>
+<div class="fe"><svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="22" class="l"/><path d="M18 12 A22 22 0 0 0 18 48" class="ao" stroke-width="3"/><circle cx="50" cy="30" r="7" class="s" opacity=".6"/></svg><div><h3>Giant squid</h3><p class="lbl">Cephalopod · Camera eye, about 27 cm wide</p><p>The largest eyes of any living animal, probably for spotting the faint glowing wake of an approaching sperm whale at more than 120 meters.</p></div></div>
+<div class="fe"><svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="22" class="l"/><path d="M12 14 Q4 30 12 46" stroke="var(--ink)" stroke-width="4" fill="none"/><path d="M20 20 Q26 30 20 40" class="ao" stroke-width="3"/><circle cx="48" cy="30" r="6" class="so"/></svg><div><h3>Brownsnout spookfish</h3><p class="lbl">Deep-sea fish · Lens plus mirror</p><p>Each eye has two parts: an upward-looking lens eye and a downward chamber that focuses light with a mirror of reflective crystal. It is the only vertebrate known to use a mirror to form an image.</p></div></div>
+<div class="fe"><svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="22" class="l"/><path d="M18 12 A22 22 0 0 0 18 48" class="ao" stroke-width="3"/><circle cx="50" cy="30" r="7" class="s" opacity=".6"/></svg><div><h3>Barreleye</h3><p class="lbl">Deep-sea fish · Tubular camera eyes</p><p>Green tubular eyes inside a transparent, fluid-filled dome. They point up to catch silhouettes and rotate forward to follow prey to the mouth.</p></div></div>
+<div class="fe"><svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="22" class="l"/><path d="M18 12 A22 22 0 0 0 18 48" class="ao" stroke-width="3"/><circle cx="50" cy="30" r="7" class="s" opacity=".6"/></svg><div><h3>Four-eyed fish</h3><p class="lbl">Estuary fish · Split pupil and graded lens</p><p>Swims with its eyes half out of the water. Each eye has two pupils and an egg-shaped lens that focuses correctly in both air and water.</p></div></div>
+<div class="fe"><svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="22" class="l"/><path d="M18 12 A22 22 0 0 0 18 48" class="ao" stroke-width="3"/><circle cx="50" cy="30" r="7" class="s" opacity=".6"/></svg><div><h3>Reindeer</h3><p class="lbl">Mammal · Camera eye with a seasonal mirror</p><p>Like cats, reindeer have a reflective tapetum behind the retina. In the Arctic winter it shifts from gold to deep blue, scattering more light through the retina in the long blue twilight.</p></div></div>
+<div class="fe"><svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="22" class="l"/><path d="M18 12 A22 22 0 0 0 18 48" class="ao" stroke-width="3"/><circle cx="50" cy="30" r="7" class="s" opacity=".6"/></svg><div><h3>Human</h3><p class="lbl">Primate · Camera eye with a fovea</p><p>About 100 million rods and 6 million cones, sharp only in a tiny central pit and constantly moving to compensate. The white sclera makes our gaze unusually easy for others to follow.</p></div></div>
+</section>
+<style>
+.back{padding:64px 0 80px}.back h2{font-size:38px;margin:0 0 20px}.back h3{font-size:24px;margin:40px 0 14px}
+.tl{list-style:none;padding:0;margin:0;border-left:2px solid var(--sea)}.tl li{position:relative;padding:0 0 16px 22px}.tl li::before{content:"";position:absolute;left:-7px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--acc)}.tl b{display:block;font:600 14px "Instrument Sans",sans-serif;color:var(--sea)}
+dl.g{margin:0}dl.g dt{font-weight:600;margin-top:12px}dl.g dd{margin:2px 0 0}
+.reads{padding-left:20px;overflow-wrap:anywhere}.reads a{word-break:break-all}.reads li{margin-bottom:8px}
+.colo{margin-top:50px;font:500 13px "Instrument Sans",sans-serif;color:var(--mute);border-top:1px solid var(--rule);padding-top:14px}
+@media print{.back{break-before:page;padding:0}.back h2{font-size:22pt}.back h3{font-size:14pt;margin:16pt 0 8pt;break-before:page}.tl li{padding-bottom:8pt;font-size:10pt}dl.g{font-size:10pt}.reads{font-size:9.6pt}}
+</style>
+<section class="wrap back" id="back">
+<h2>Timeline</h2>
+<ul class="tl">
+<li><b>About 4 billion years ago</b>Earliest life. Within a few hundred million years, cells are sensing and using light.</li>
+<li><b>About 3.4 billion years ago</b>Earliest convincing evidence of photosynthesis.</li>
+<li><b>About 2.4 billion years ago</b>Oxygen from cyanobacteria begins to accumulate in the atmosphere.</li>
+<li><b>About 1.5 billion years ago</b>Eukaryotic algae acquire chloroplasts; eyespots will evolve in several lineages.</li>
+<li><b>Over 600 million years ago</b>Animal opsins have appeared; early animals sense light without eyes.</li>
+<li><b>About 541 million years ago</b>The Cambrian explosion begins.</li>
+<li><b>About 530 million years ago</b>Trilobites with compound eyes; the oldest known well-preserved eyes.</li>
+<li><b>About 500 million years ago</b>Early vertebrates have camera eyes; the nautilus lineage has pinhole eyes.</li>
+<li><b>About 470 million years ago</b>Plants move onto land, bringing their light sensors.</li>
+<li><b>About 430 million years ago</b>Last common ancestor of groupers and humans.</li>
+<li><b>About 200 to 66 million years ago</b>Mammals, largely nocturnal, lose two of four cone types.</li>
+<li><b>About 30 to 40 million years ago</b>Old World primates regain a third cone through gene duplication.</li>
+<li><b>1859</b>Darwin addresses the evolution of the eye in <i>On the Origin of Species</i>.</li>
+<li><b>1880</b>Charles and Francis Darwin show that a seedling's tip senses light.</li>
+<li><b>1971</b>Bacteriorhodopsin described in a salt-loving archaeon.</li>
+<li><b>1994</b>Nilsson and Pelger estimate a camera eye could evolve in under half a million years.</li>
+<li><b>1995</b>Mouse <i>Pax6</i> gene builds eyes on fruit-fly legs.</li>
+<li><b>2005</b>Channelrhodopsin from algae used to make nerve cells respond to light.</li>
+<li><b>2008</b>Living barreleye filmed for the first time.</li>
+<li><b>2017</b>First gene therapy for an inherited disease, of the retina, approved in America.</li>
+<li><b>2021</b>Partial sight restored to a blind man using an algal light sensor.</li>
+</ul>
+
+<h3>Glossary</h3>
+<dl class="g">
+<dt>Bioluminescence</dt><dd>Light produced by a living organizm through a chemical reaction. In the ocean it is mostly blue.</dd>
+<dt>Chromatic aberration</dt><dd>The failure of a lens to focus all colors at the same point, because each wavelength bends by a different amount.</dd>
+<dt>Cone</dt><dd>A photoreceptor that works in bright light and, with other cone types, supports color vision.</dd>
+<dt>Convergent evolution</dt><dd>The independent evolution of similar features in unrelated lineages, such as the camera eyes of octopuses and vertebrates.</dd>
+<dt>Cryptochrome</dt><dd>A blue-light sensor protein related to DNA-repair enzymes, involved in daily clocks and possibly magnetic sensing.</dd>
+<dt>Fovea</dt><dd>A small central pit in the retina of some vertebrates, packed with cones, giving the sharpest vision.</dd>
+<dt>Ommatidium</dt><dd>A single unit of a compound eye, with its own lens and photoreceptors.</dd>
+<dt>Opsin</dt><dd>A light-sensitive protein that holds a molecule of retinal. The basis of animal vision.</dd>
+<dt>Phototaxis</dt><dd>Movement toward or away from light.</dd>
+<dt>Phytochrome</dt><dd>A plant (and microbial) sensor that switches between forms in red and far-red light.</dd>
+<dt>Retinal</dt><dd>A molecule derived from vitamin A that changes shape when it absorbs light.</dd>
+<dt>Rhodopsin</dt><dd>An opsin combined with retinal. The term covers both the microbial and the animal families.</dd>
+<dt>Rod</dt><dd>A highly sensitive photoreceptor used for vision in dim light.</dd>
+<dt>Saccade</dt><dd>A rapid movement of the eye between points of fixation.</dd>
+<dt>Tapetum lucidum</dt><dd>A reflective layer behind the retina of many animals, such as cats and sharks, that gives light a second pass through the photoreceptors and makes eyes shine at night.</dd>
+</dl>
+
+<h3>Further reading</h3>
+<ul class="reads">
+<li>Michael F. Land and Dan-Eric Nilsson, <i>Animal Eyes</i>, second edition (Oxford University Press, 2012). The standard reference on the optics of eyes.</li>
+<li>Thomas W. Cronin, Sönke Johnsen, N. Justin Marshall and Eric J. Warrant, <i>Visual Ecology</i> (Princeton University Press, 2014).</li>
+<li>Andrew Parker, <i>In the Blink of an Eye</i> (Free Press, 2003). The light switch hypothesis.</li>
+<li>Ed Yong, <i>An Immense World</i> (Random House, 2022). A broad, readable tour of animal senses.</li>
+<li>Daniel Chamovitz, <i>What a Plant Knows</i> (Scientific American / Farrar, Straus and Giroux, 2012). Plant sensing, light included.</li>
+<li>Edith Widder, <i>Below the Edge of Darkness</i> (Random House, 2021). Bioluminescence and deep-sea vision.</li>
+<li>Dan-Eric Nilsson and Susanne Pelger, "A pessimistic estimate of the time required for an eye to evolve", <i>Proceedings of the Royal Society B</i>, 1994.</li>
+<li>Gregory Gavelis and colleagues, "Eye-like ocelloids are built from different endosymbiotically acquired components", <i>Nature</i>, 2015.</li>
+<li>Nils Schuergers and colleagues, "Cyanobacteria use micro-optics to sense light direction", <i>eLife</i>, 2016.</li>
+<li>Dan-Eric Nilsson and colleagues, "A unique advantage for giant eyes in giant squid", <i>Current Biology</i>, 2012.</li>
+<li>Zuzana Musilova and colleagues, "Vision using multiple distinct rod opsins in deep-sea fishes", <i>Science</i>, 2019.</li>
+<li>José-Alain Sahel and colleagues, "Partial recovery of visual function in a blind patient after optogenetic therapy", <i>Nature Medicine</i>, 2021.</li>
+<li>Hiromi Kobayashi and Shiro Kohshima, "Unique morphology of the human eye", <i>Nature</i>, 1997.</li>
+</ul>
+<h3 id="sources">Sources</h3>
+<p>The cover photographs come from Wikimedia Commons. Each is used under the license shown and was cropped to a circle; nothing else was changed. Where a license is CC BY-SA, the cropped version is shared under the same license.</p>
+<p class="lbl" style="color:var(--sea);margin-top:16px">Cover photographs</p><ol class="reads"><li><i>Homo sapiens</i> (Human). “Human eye close up, anterior view.jpg,” by Rapidreflex. CC BY-SA 4.0. Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Human_eye_close_up%2C_anterior_view.jpg">https://commons.wikimedia.org/wiki/File:Human_eye_close_up%2C_anterior_view.jpg</a></li><li><i>Octopus vulgaris</i> (Common octopus). “Octopus eyes closeup.jpg,” by Victor Micallef. CC BY-SA 4.0. Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Octopus_eyes_closeup.jpg">https://commons.wikimedia.org/wiki/File:Octopus_eyes_closeup.jpg</a></li><li><i>Felis catus</i> (Cat). “Green cat eyes in macro (Unsplash) (cropped).jpg,” by Antonio Lapa, via Unsplash. CC0 (Unsplash, 2016). Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Green_cat_eyes_in_macro_%28Unsplash%29_%28cropped%29.jpg">https://commons.wikimedia.org/wiki/File:Green_cat_eyes_in_macro_%28Unsplash%29_%28cropped%29.jpg</a></li><li><i>Capra hircus</i> (Goat). “Closeup of goat eye.jpg,” by Jo Naylor. CC BY 2.0. Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Closeup_of_goat_eye.jpg">https://commons.wikimedia.org/wiki/File:Closeup_of_goat_eye.jpg</a></li><li><i>Sepiida</i> (Cuttlefish, species unidentified). “Cuttlefish eye closeup.JPG,” by Alexander Vasenin. CC BY-SA 3.0. Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Cuttlefish_eye_closeup.JPG">https://commons.wikimedia.org/wiki/File:Cuttlefish_eye_closeup.JPG</a></li><li><i>Phidippus regius</i> (Regal jumping spider). “Eyes of a Female Jumping Spider - Phidippus regius - Florida (8177287529).jpg,” by Thomas Shahan. CC BY 2.0. Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Eyes_of_a_Female_Jumping_Spider_-_Phidippus_regius_-_Florida_%288177287529%29.jpg">https://commons.wikimedia.org/wiki/File:Eyes_of_a_Female_Jumping_Spider_-_Phidippus_regius_-_Florida_%288177287529%29.jpg</a></li><li><i>Odontodactylus scyllarus</i> (Peacock mantis shrimp). “Odontodactylus scyllarus eyes.jpg,” by Cédric Peneau. CC BY-SA 4.0. Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Odontodactylus_scyllarus_eyes.jpg">https://commons.wikimedia.org/wiki/File:Odontodactylus_scyllarus_eyes.jpg</a></li><li><i>Uroplatus fimbriatus</i> (Common flat-tail gecko). “Common Flat-tail Gecko Eye Uroplatus fimbriatus (7623719236).jpg,” by Bernard Dupont. CC BY-SA 2.0. Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Common_Flat-tail_Gecko_Eye_Uroplatus_fimbriatus_%287623719236%29.jpg">https://commons.wikimedia.org/wiki/File:Common_Flat-tail_Gecko_Eye_Uroplatus_fimbriatus_%287623719236%29.jpg</a></li><li><i>Pecten maximus</i> (Great scallop). “Yeux et tentacules d&#x27;une coquille Saint-Jacques (Pecten maximus) (Ifremer 00570-68227 - 49128).jpg,” by Olivier Dugornay, Ifremer. CC BY 4.0. Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Yeux_et_tentacules_d%27une_coquille_Saint-Jacques_%28Pecten_maximus%29_%28Ifremer_00570-68227_-_49128%29.jpg">https://commons.wikimedia.org/wiki/File:Yeux_et_tentacules_d%27une_coquille_Saint-Jacques_%28Pecten_maximus%29_%28Ifremer_00570-68227_-_49128%29.jpg</a></li><li><i>Bubo bubo</i> (Eurasian eagle-owl). “Eagle(owl)-eye.JPG,” by Woodwalker. CC BY 3.0. Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Eagle%28owl%29-eye.JPG">https://commons.wikimedia.org/wiki/File:Eagle%28owl%29-eye.JPG</a></li><li><i>Hexanchus nakamurai</i> (Bigeyed sixgill shark). “Hexanchus nakamurai JNC2615 Eye.JPG,” by Jean-Lou Justine. CC BY-SA 3.0. Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Hexanchus_nakamurai_JNC2615_Eye.JPG">https://commons.wikimedia.org/wiki/File:Hexanchus_nakamurai_JNC2615_Eye.JPG</a></li><li><i>Crocodylus siamensis</i> (Siamese crocodile). “Crocodylus siamensis closeup.jpg,” by Yan Schweizer. CC BY-SA 3.0. Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Crocodylus_siamensis_closeup.jpg">https://commons.wikimedia.org/wiki/File:Crocodylus_siamensis_closeup.jpg</a></li><li><i>Bison bonasus</i> (European bison). “Bison bonasus right eye close-up.jpg,” by Michael Gäbler. CC BY 3.0. Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Bison_bonasus_right_eye_close-up.jpg">https://commons.wikimedia.org/wiki/File:Bison_bonasus_right_eye_close-up.jpg</a></li></ol>
+<p class="lbl" style="color:var(--sea);margin-top:16px">“Did you know?” notes and corrected facts</p><ul class="reads"><li><b>Chapter 1: sunlight’s escape from the sun.</b> R. Mitalas and K. R. Sills, “On the photon diffusion time scale for the Sun,” <i>The Astrophysical Journal</i>, 1992. Estimates from other models range from a few thousand years to more than a million.</li><li><b>Chapter 2: Kühne’s optogram.</b> Howard Fischer, “Optography: Recorded on the retina,” <i>Hektoen International</i>, 2024. <a href="https://hekint.org/2024/05/09/optography-recorded-on-the-retina/">hekint.org/2024/05/09/optography-recorded-on-the-retina</a></li><li><b>Chapter 8: the scallop’s guanine mirror.</b> Benjamin A. Palmer and colleagues, “The image-forming mirror in the eye of the scallop,” <i>Science</i>, 2017.</li><li><b>Chapter 9: circularly polarized light.</b> Tsyr-Huei Chiou and colleagues, “Circular polarization vision in a stomatopod crustacean,” <i>Current Biology</i>, 2008.</li><li><b>Chapter 11: the Hawaiian bobtail squid.</b> Brian W. Jones and Michele K. Nishiguchi, “Counterillumination in the Hawaiian bobtail squid, <i>Euprymna scolopes</i>,” <i>Marine Biology</i>, 2004.</li><li><b>Chapter 11: how many sea animals make light.</b> Séverine Martini and Steven H. D. Haddock, “Quantification of bioluminescence from the surface to the deep sea demonstrates its predominance as an ecological trait,” <i>Scientific Reports</i>, 2017. <a href="https://doi.org/10.1038/srep45750">doi.org/10.1038/srep45750</a></li><li><b>Chapter 11: the silver spinyfin’s 38 rod opsins.</b> Zuzana Musilova and colleagues, “Vision using multiple distinct rod opsins in deep-sea fishes,” <i>Science</i>, 2019.</li><li><b>Chapter 12: reindeer eyes in winter.</b> Karl-Arne Stokkan and colleagues, “Shifting mirrors: adaptive changes in retinal reflections to winter darkness in Arctic reindeer,” <i>Proceedings of the Royal Society B</i>, 2013.</li><li><b>Chapter 12: how fish sleep.</b> Louis C. Leung and colleagues, “Neural signatures of sleep in zebrafish,” <i>Nature</i>, 2019. Snell’s window follows from the refractive index of water; see any optics textbook on total internal reflection.</li><li><b>Chapter 13: the white of the human eye.</b> Hiromi Kobayashi and Shiro Kohshima, “Unique morphology of the human eye,” <i>Nature</i>, 1997. <a href="https://doi.org/10.1038/42842">doi.org/10.1038/42842</a></li><li><b>Chapter 13: the lens, as old as you.</b> Niels Lynnerup and colleagues, “Radiocarbon dating of the human eye lens crystallines reveal proteins without carbon turnover throughout life,” <i>PLoS ONE</i>, 2008.</li><li><b>Chapter 14: sight returning in cavefish hybrids.</b> Richard Borowsky, “Restoring sight in blind cavefish,” <i>Current Biology</i>, 2008. Summary: <a href="https://www.sciencedaily.com/releases/2008/01/080107120911.htm">sciencedaily.com/releases/2008/01/080107120911.htm</a></li></ul>
+<p style="color:var(--mute);font-size:14px">Other facts in the book draw on the studies listed under Further reading and on standard references. Diagrams were drawn for this edition.</p>
+<h3 id="plates">List of plates</h3><ul class="toc"><li><span class="n">1</span><span>The water window</span></li><li><span class="n">2</span><span>The switch at the bottom of every animal eye</span></li><li><span class="n">3</span><span>Single cells that sense direction</span></li><li><span class="n">4</span><span>How a plant reads light</span></li><li><span class="n">5</span><span>Fungi with lenses</span></li><li><span class="n">6</span><span>Light sensing across the tree of life</span></li><li><span class="n">7</span><span>From patch to camera</span></li><li><span class="n">8</span><span>A jellyfish with 24 eyes</span></li><li><span class="n">9</span><span>Five main ways to make an image</span></li><li><span class="n">10</span><span>The scallop's mirror eyes</span></li><li><span class="n">11</span><span>The compound eye</span></li><li><span class="n">12</span><span>Counting color receptors</span></li><li><span class="n">13</span><span>Two camera eyes, built two ways</span></li><li><span class="n">14</span><span>Cones gained and lost</span></li><li><span class="n">15</span><span>The vertical ocean</span></li><li><span class="n">16</span><span>The biggest eyes</span></li><li><span class="n">17</span><span>The barreleye</span></li><li><span class="n">18</span><span>Pupils</span></li><li><span class="n">19</span><span>The human eye</span></li><li><span class="n">20</span><span>A signaling eye</span></li><li><span class="n">21</span><span>Lending sight</span></li></ul>
+<p class="colo">Something Looking Back. Text and diagrams prepared for this edition; illustrations are explanatory diagrams and not drawn to scale unless stated. Darwin's 1859 text is quoted from the first edition of <i>On the Origin of Species</i>.</p>
+</section>
+<script>{const eyes=[...document.querySelectorAll('.cover .ey')];let i=0;const calm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(eyes.length>1&&!calm){setInterval(()=>{if(document.hidden)return;eyes[i].classList.remove('on');i=(i+1)%eyes.length;eyes[i].classList.add('on')},4000)}}</script>
+</body>
+</html>
